@@ -18,7 +18,8 @@ permissions:
 jobs:
   quality:
     name: Validate · syntax · smoke · a11y · SW · XSS · trust · inventory
-    runs-on: ubuntu-latest
+    # Playwright 1.57.0 does not support Ubuntu 26; keep this job on Ubuntu 24.04.
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout
         uses: actions/checkout@v5
