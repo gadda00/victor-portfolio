@@ -482,7 +482,7 @@
       { actions: [
         { label: '💰 Ballpark for ' + esc(shortName(d.combos[0].id)), primary: true, onClick: function () { startEstimate(d.combos[0].id); }, track: 'assistant-domain-estimate' },
         { label: '💬 Ask Victor directly', href: waLink('Hi Victor — I\'m exploring ' + d.label + '. ' + (rawText ? 'Context: ' + rawText : 'Where would we start?')), newTab: true, track: 'assistant-domain-wa' },
-        { label: '📅 Book the free assessment', onClick: function () { goTab('schedule'); }, track: 'assistant-domain-book' }
+        { label: '📅 Book a free 30-minute scoping call', onClick: function () { goTab('schedule'); }, track: 'assistant-domain-book' }
       ] },
       DEFAULT_CHIPS
     );
@@ -614,7 +614,7 @@
       {
         assumptions: assumptions,
         actions: [
-          { label: '📅 Book the free assessment', primary: true, onClick: function () { track('assistant_cta_book'); notifyHandoff('calendar'); goTab('schedule'); }, track: 'assistant-cta-book' },
+          { label: '📅 Book a free 30-minute scoping call', primary: true, onClick: function () { track('assistant_cta_book'); notifyHandoff('calendar'); goTab('schedule'); }, track: 'assistant-cta-book' },
           { label: '💬 Continue on WhatsApp', href: waLink('Hi Victor — I got an estimate on your site for ' + estimate.service.name + ' (' + estimate.result.range + '). Can we talk it through?'), newTab: true, onClick: function () { notifyHandoff('WhatsApp'); }, track: 'assistant-cta-whatsapp' },
           { label: '📧 Send this as a brief', onClick: function () { track('assistant_cta_brief'); notifyHandoff('brief form'); prefillForm(estimateSummary()); }, track: 'assistant-cta-brief' }
         ]
@@ -655,7 +655,7 @@
   function kejaAnswer() {
     track('assistant_keja');
     botReply(
-      '<strong>Keja AI</strong> — a client platform I built for CHACADOM INVESTMENTS, live in public trial at <a href="https://keja.app" target="_blank" rel="noopener noreferrer" style="color:var(--accent)">keja.app</a>. Real-estate intelligence covering the full transaction lifecycle — <strong>Discover → Verify → Analyse → Finance → Invest → Transact → Manage</strong> — with verified titles, investment scoring on every listing, market data, and dedicated workspaces for 8 stakeholder types (buyers, sellers, landlords, tenants, investors, developers, banks, institutions).',
+      '<strong>Keja AI</strong> — a client platform I built for CHACADOM INVESTMENTS, live in public trial at <a href="https://keja.app" target="_blank" rel="noopener noreferrer" style="color:var(--accent)">keja.app</a>. Real-estate intelligence covering the full transaction lifecycle — <strong>Discover → Verify → Analyse → Finance → Invest → Transact → Manage</strong> — with title/document verification tools and listing-level investment scoring, market data, and dedicated workspaces for 8 stakeholder types (buyers, sellers, landlords, tenants, investors, developers, banks, institutions).',
       { actions: [
         { label: '🌐 Visit keja.app', primary: true, href: 'https://keja.app', newTab: true, track: 'assistant-keja-visit' },
         { label: '📦 See all case studies', href: '/projects/', track: 'assistant-keja-cases' }
@@ -667,17 +667,17 @@
   function casesAnswer() {
     track('assistant_cases');
     botReply(
-      'Six shipped systems, each with the constraint that made it hard: <ul class="msg-assumptions">' +
-      '<li><strong>Tapi Learn (client)</strong> — multilingual AI learning product, 11K+ learners across 38 countries</li>' +
-      '<li><strong>Keja AI (client)</strong> — real-estate trust platform, 7-stage transaction lifecycle, public trial at keja.app</li>' +
-      '<li><strong>Fraud Detection System</strong> — real-time scoring in Go, PCI/PSD2-informed controls</li>' +
-      '<li><strong>KilimoPRO</strong> — agricultural intelligence across 8 IGAD countries</li>' +
-      '<li><strong>Verxlite</strong> — universal AI workflow agent for sales &amp; ops</li>' +
-      '<li><strong>AgentReplay</strong> — open-source deterministic agent replay, zero model calls</li>' +
+      'Selected portfolio work across client engagements, open-source software and prototypes, each with the constraint that made it hard: <ul class="msg-assumptions">' +
+      '<li><strong>Tapi Learn (client)</strong> — multilingual AI learning features; ACLA-reported platform reach is not attributed to the AI layer</li>' +
+      '<li><strong>Keja AI (client)</strong> — seven-stage real-estate platform in public trial; user and transaction outcomes are not published</li>' +
+      '<li><strong>Fraud Detection System</strong> — open-source Go scoring implementation; offline evaluation only, not a compliance certification</li>' +
+      '<li><strong>KilimoPRO</strong> — open-source agricultural-AI prototype for low-connectivity workflows; field validation is not claimed</li>' +
+      '<li><strong>Verxlite</strong> — sales and operations workflow tooling; user-impact outcomes are not reported</li>' +
+      '<li><strong>AgentReplay</strong> — MIT-licensed open-source replay; pure replay uses stored calls, while hybrid branches may call live models</li>' +
       '</ul>Full details — constraints, evidence, links — on the Case Studies page.',
       { actions: [
         { label: '📦 Open case studies', primary: true, href: '/projects/', track: 'assistant-cases-open' },
-        { label: '📅 Book the free assessment', onClick: function () { goTab('schedule'); }, track: 'assistant-cases-book' }
+        { label: '📅 Book a free 30-minute scoping call', onClick: function () { goTab('schedule'); }, track: 'assistant-cases-book' }
       ] },
       DEFAULT_CHIPS
     );
@@ -686,11 +686,11 @@
   function aboutAnswer() {
     track('assistant_about');
     botReply(
-      '<strong>Victor Ndunda</strong> — a production AI systems engineer based in Nairobi. I turn high-value workflows into reliable AI systems: RAG knowledge tools, agents, automation, forecasting, fraud detection. Six systems shipped, including client products used by 11K+ learners (Tapi Learn) and a real-estate platform in public trial (Keja AI). I work in English, French and Swahili, build for low-bandwidth and offline contexts, and write up the engineering so it can be judged on evidence.',
+      '<strong>Victor Ndunda</strong> — a production AI systems engineer based in Nairobi. I turn high-value workflows into reliable AI systems: RAG knowledge tools, agents, automation, forecasting, fraud detection. My portfolio spans client engagements, open-source tools and prototypes in RAG, agent workflows, forecasting and fraud detection. ACLA reports 11,000+ learners across 38 countries on the overall Tapi Learn platform; those client-reported figures are not attributed to its AI features. Keja AI is in public trial, with user and transaction outcomes not published here. I work in English, French and Swahili, build for low-bandwidth and offline contexts, and write up the engineering so it can be judged on evidence.',
       { actions: [
         { label: '📦 Case studies', href: '/projects/', track: 'assistant-about-cases' },
         { label: '📄 Resume', href: '/resume/', track: 'assistant-about-resume' },
-        { label: '📅 Book the free assessment', onClick: function () { goTab('schedule'); }, track: 'assistant-about-book' }
+        { label: '📅 Book a free 30-minute scoping call', onClick: function () { goTab('schedule'); }, track: 'assistant-about-book' }
       ] },
       DEFAULT_CHIPS
     );
@@ -718,7 +718,7 @@
     track('assistant_offline');
     botReply(
       'Yes — <strong>offline-first is a shipped specialty, not a slideware claim</strong>: on-device TFLite models on $80 Android phones, syncing when connectivity returns. Products run in <strong>English · Français · Kiswahili</strong> on low-bandwidth connections. If your users have weak connectivity, say so in the assessment — it changes the architecture.',
-      { actions: [{ label: '📅 Book the free assessment', onClick: function () { goTab('schedule'); }, track: 'assistant-offline-book' }] },
+      { actions: [{ label: '📅 Book a free 30-minute scoping call', onClick: function () { goTab('schedule'); }, track: 'assistant-offline-book' }] },
       DEFAULT_CHIPS
     );
   }
@@ -790,7 +790,7 @@
     if (has(t, ['how long', 'timeline', 'duration', 'when can', 'how fast', 'how quick', 'delivery', 'weeks', 'months'])) {
       track('assistant_intent', { i: 'timeline' });
       botReply('Published timelines: <strong>Needs Assessment 1–2 weeks</strong> · <strong>Starter Build 2–3 weeks</strong> · <strong>Big Projects 6–24 weeks</strong>. Custom builds scale with scope — we agree the timeline in writing before starting.',
-        { actions: [{ label: '📅 Book the free assessment', primary: true, onClick: function () { goTab('schedule'); }, track: 'assistant-cta-book-tl' }] }, DEFAULT_CHIPS);
+        { actions: [{ label: '📅 Book a free 30-minute scoping call', primary: true, onClick: function () { goTab('schedule'); }, track: 'assistant-cta-book-tl' }] }, DEFAULT_CHIPS);
       return;
     }
     if (has(t, ['how do you work', 'process', 'engagement', 'steps', 'what happens', 'methodology', 'how it works'])) {
@@ -838,7 +838,7 @@
     }
     if (has(t, ['small business', 'startup', 'smb', 'sme', 'chama'])) {
       track('assistant_intent', { i: 'smb' });
-      botReply('Yes — there\'s a dedicated <strong>AI for Small Business</strong> service from <strong>$3,000 / KES 240K</strong>, and the <strong>Starter Build</strong> ($12,000 — or 3 instalments of $4,200 — + $1,400/mo care) is built for first AI projects.');
+      botReply('Yes — there\'s a dedicated <strong>AI for Small Business</strong> service from <strong>$3,000 / KES 240K</strong>, and the <strong>Starter Build</strong> ($12,000 / KES 960K, or 3 payments of $4,000 / KES 320K each with no fees — plus optional $1,400/mo care) is built for first AI projects.');
       return;
     }
     if (has(t, ['training', 'workshop', 'team', 'upskill', 'coach'])) {
@@ -881,7 +881,7 @@
       track('assistant_intent', { i: 'unsure' });
       botReply('That\'s exactly what the free assessment is for — bring the workflow or the idea, and you\'ll leave with an honest build/no-build read and the smallest useful first step. If you\'d rather explore package prices first, I can walk you through them.',
         { actions: [
-          { label: '📅 Book the free assessment', primary: true, onClick: function () { goTab('schedule'); }, track: 'assistant-cta-book-unsure' },
+          { label: '📅 Book a free 30-minute scoping call', primary: true, onClick: function () { goTab('schedule'); }, track: 'assistant-cta-book-unsure' },
           { label: '💰 Show packages', onClick: packagesAnswer, track: 'assistant-cta-pkg-unsure' }
         ] });
       return;

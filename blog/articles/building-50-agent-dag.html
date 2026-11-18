@@ -4,22 +4,22 @@
 <meta charset="UTF-8" />
 <meta name="format-detection" content="telephone=no" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Building a 50-Agent Multi-Agent DAG Pipeline — Victor Ndunda</title>
-<meta name="description" content="How I designed and built Busara AI's 6-stage parallel DAG pipeline with 50 specialized agents — from Kahn's topological sort to circuit breakers and O(1) LRU caching." />
+<title>Building a Six-Stage Multi-Agent DAG Pipeline — Victor Ndunda</title>
+<meta name="description" content="A technical walkthrough of Busara AI's six-stage DAG design, Kahn's topological sort, circuit breakers and LRU caching. The article distinguishes the project-reported task inventory from measured product performance." />
 <link rel="canonical" href="https://victorndunda.com/blog/articles/building-50-agent-dag.html" />
 <meta name="author" content="Victor Ndunda" />
 <meta name="keywords" content="multi-agent, DAG, TypeScript, Busara AI, orchestration" />
 <meta name="theme-color" content="#0a0e1a" />
 <meta name="color-scheme" content="dark light" />
 <meta property="og:type" content="article" />
-<meta property="og:title" content="Building a 50-Agent Multi-Agent DAG Pipeline" />
-<meta property="og:description" content="Deep technical breakdown of Busara AI's 50-agent multi-agent DAG pipeline. Covers Kahn's topological sort, parallel execution, circuit breakers, O(1) LRU caching, and 6-stage orchestration in TypeScript." />
+<meta property="og:title" content="Building a Six-Stage Multi-Agent DAG Pipeline" />
+<meta property="og:description" content="Technical walkthrough of Busara AI's six-stage DAG design, topological sorting, parallel execution, circuit breakers and LRU caching. Architecture counts and internal timing examples are project-reported; benchmark limitations are stated in the article." />
 <meta property="og:url" content="https://victorndunda.com/blog/articles/building-50-agent-dag.html" />
 <meta property="og:image" content="https://victorndunda.com/og-image.png" />
 <meta property="og:site_name" content="Victor Ndunda" />
 <meta property="og:locale" content="en_US" />
 <meta property="article:published_time" content="2026-07-01" />
-<meta property="article:modified_time" content="2026-10-02" />
+<meta property="article:modified_time" content="2026-11-18" />
 <meta property="article:author" content="Victor Ndunda" />
 <meta property="article:tag" content="multi-agent" />
 <meta property="article:tag" content="DAG" />
@@ -27,8 +27,8 @@
 <meta property="article:tag" content="Busara AI" />
 <meta property="article:tag" content="orchestration" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Building a 50-Agent Multi-Agent DAG Pipeline" />
-<meta name="twitter:description" content="Deep technical breakdown of Busara AI's 50-agent multi-agent DAG pipeline. Covers Kahn's topological sort, parallel execution, circuit breakers, O(1) LRU caching, and 6-stage orchestration in TypeScript." />
+<meta name="twitter:title" content="Building a Six-Stage Multi-Agent DAG Pipeline" />
+<meta name="twitter:description" content="Technical walkthrough of Busara AI's six-stage DAG design, topological sorting, parallel execution, circuit breakers and LRU caching. Architecture counts and internal timing examples are project-reported; benchmark limitations are stated in the article." />
 <meta name="twitter:image" content="https://victorndunda.com/og-image.png" />
 <meta name="twitter:creator" content="@victor_ndunda" />
 
@@ -44,12 +44,12 @@
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Building a 50-Agent Multi-Agent DAG Pipeline",
-  "description": "Deep technical breakdown of Busara AI's 50-agent multi-agent DAG pipeline. Covers Kahn's topological sort, parallel execution, circuit breakers, O(1) LRU caching, and 6-stage orchestration in TypeScript.",
+  "headline": "Building a Six-Stage Multi-Agent DAG Pipeline",
+  "description": "Technical walkthrough of Busara AI's six-stage DAG design, topological sorting, parallel execution, circuit breakers and LRU caching. Architecture counts and internal timing examples are project-reported; benchmark limitations are stated in the article.",
   "image": "https://victorndunda.com/og-image.png",
   "url": "https://victorndunda.com/blog/articles/building-50-agent-dag.html",
   "datePublished": "2026-07-01",
-  "dateModified": "2026-10-02",
+  "dateModified": "2026-11-18",
   "author": {
     "@type": "Person",
     "name": "Victor Ndunda",
@@ -85,7 +85,7 @@
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://victorndunda.com/" },
     { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://victorndunda.com/blog/" },
-    { "@type": "ListItem", "position": 3, "name": "Building a 50-Agent Multi-Agent DAG Pipeline", "item": "https://victorndunda.com/blog/articles/building-50-agent-dag.html" }
+    { "@type": "ListItem", "position": 3, "name": "Building a Six-Stage Multi-Agent DAG Pipeline", "item": "https://victorndunda.com/blog/articles/building-50-agent-dag.html" }
   ]
 }
 </script>
@@ -153,15 +153,15 @@
 <main id="main">
 <article class="article">
   <span class="article-tag" style="background:rgba(0,212,255,0.1);color:#00d4ff">AI · Engineering</span>
-  <h1>Building a 50-Agent Multi-Agent DAG Pipeline</h1>
-  <div class="article-meta">By Victor Ndunda · July 1, 2026 · 5 min read · <span style="color:var(--accent)">updated Oct 2, 2026</span></div>
+  <h1>Building a Six-Stage Multi-Agent DAG Pipeline</h1>
+  <div class="article-meta">By Victor Ndunda · July 1, 2026 · 5 min read · <span style="color:var(--accent)">updated Nov 18, 2026</span></div>
   <div class="article-body">
-    <p>When I started building Busara AI, I knew that the future of AI wasn't a single monolithic model doing everything — it was a team of specialized agents, each an expert in its domain, working together in a coordinated pipeline. What I didn't fully appreciate was how challenging it would be to orchestrate 50 agents with complex dependencies, handle failures gracefully, and do it all fast enough to deliver results in under 30 seconds.</p>
+    <p>When I started building Busara AI, I knew that the future of AI wasn't a single monolithic model doing everything — it was a team of specialized agents, each an expert in its domain, working together in a coordinated pipeline. The difficult part was coordinating a multi-stage task inventory with dependencies and failure handling. The article describes a 50-task architecture; that design count does not mean every task is an independent agent active on every request.</p>
     <p>This article is the technical deep-dive into how I built the Busara AI v7.0 multi-agent framework — the architecture, the algorithms, and the hard-won lessons.</p>
 
     <h2>The Problem: Why Multi-Agent?</h2>
     <p>Most AI applications today use a single LLM to handle everything: understanding the request, retrieving relevant data, reasoning about the answer, and generating the response. This works for simple tasks but breaks down for complex, multi-dimensional analysis. A single model can't be an expert in everything. When you ask it to forecast time series data AND detect anomalies AND infer causal relationships AND generate code, the quality of each individual task degrades.</p>
-    <p>The multi-agent approach is different. Instead of one model trying to do everything, you have 50 specialized agents, each focused on a specific domain. The Data Profiling agent knows everything about statistical summaries. The Anomaly Ensemble agent is an expert in Z-score, IQR, and EWMA detection. The Holt-Winters Forecast agent lives and breathes triple exponential smoothing. Each agent does one thing extremely well, and the results are combined into a comprehensive analysis.</p>
+    <p>The multi-agent approach is different. Instead of one model trying to do everything, the described architecture assigns specialized tasks to distinct agents. The count of 50 is the project-reported v7.0 design inventory, not an independently audited runtime count. The Data Profiling agent knows everything about statistical summaries. The Anomaly Ensemble agent is an expert in Z-score, IQR, and EWMA detection. The Holt-Winters Forecast agent lives and breathes triple exponential smoothing. Each agent does one thing extremely well, and the results are combined into a comprehensive analysis.</p>
 
     <h2>The Architecture: DAG-Based Orchestration</h2>
     <p>The core of the framework is a <strong>Directed Acyclic Graph (DAG)</strong> that defines the execution order and dependencies between agents. Agents are organized into 6 stages, and within each stage, agents run in parallel. The DAG ensures that an agent only executes after all its dependencies have completed.</p>
@@ -210,7 +210,7 @@
 }</code></pre>
 
     <h2>Circuit Breakers</h2>
-    <p>In a 50-agent pipeline, failures are inevitable. An API might time out, a dataset might be malformed, or an algorithm might hit an edge case. Without protection, a single failure can cascade through the entire pipeline. I implemented <strong>circuit breakers</strong> for each agent, following the pattern from Michael Nygard's "Release It!".</p>
+    <p>In a multi-stage pipeline with many agent tasks, failures are inevitable. An API might time out, a dataset might be malformed, or an algorithm might hit an edge case. Without protection, a single failure can cascade through the entire pipeline. I implemented <strong>circuit breakers</strong> for each agent, following the pattern from Michael Nygard's "Release It!".</p>
     <p>After 3 consecutive failures, the circuit "opens" — subsequent calls to that agent are skipped for 60 seconds, returning a "circuit_breaker_open" status. After the reset timeout, the circuit goes "half_open" — one trial call is allowed. If it succeeds, the circuit closes; if it fails, it reopens. This prevents the pipeline from repeatedly invoking a broken agent and wasting time.</p>
 
     <h2>Smart Caching (O(1) LRU)</h2>
@@ -220,8 +220,8 @@
     <p>One of the most important features for user experience is transparency. When a user uploads a dataset, they don't want to stare at a spinner for 30 seconds — they want to see what's happening. I implemented <strong>Server-Sent Events (SSE)</strong> to stream progress updates in real time. As each agent starts, runs, and completes, the server pushes an event to the client, which updates the DAG visualizer with status colors and timing information.</p>
 
     <h2>Results</h2>
-    <p>The 50-agent pipeline processes a typical dataset (1,000 rows × 10 columns) in under 30 seconds. The parallel execution within stages means that the total time is roughly the sum of the longest agent in each stage, not the sum of all agents. With 50 agents across 6 stages, the effective parallelism ratio is about 6x — meaning the pipeline runs roughly six times faster than sequential execution would.</p>
-    <p>But the real result isn't speed — it's depth. In 30 seconds, a user gets anomaly detection, forecasting, causal inference, clustering, regression, code generation, and a narrative report. That's the power of multi-agent orchestration: not one model trying to do everything, but 50 experts working together.</p>
+    <p>The original v7.0 article reported processing a 1,000-row × 10-column dataset in under 30 seconds. Hardware, data characteristics, provider/model calls, repetitions, concurrency limits and a measurement script are not published here, so this is an internal project example, not a reproducible or independently benchmarked latency claim. A six-stage DAG can shorten the critical path for independent tasks, but no 6× measured speedup is established without a sequential-baseline experiment.</p>
+    <p>The intended value is the combination of anomaly detection, forecasting, causal inference, clustering, regression and reporting in one workflow. This article describes a system design; it does not establish a generalized speed or customer-impact result.</p>
 
     <div style="margin:3rem 0 0;padding:1.75rem;border:1px solid var(--border);border-radius:14px;background:var(--bg-elev,var(--bg-card));text-align:center">
   <p style="color:var(--text);font-weight:600;margin:0 0 0.5rem;font-size:1.02rem">Working on something similar?</p>

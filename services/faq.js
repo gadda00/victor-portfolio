@@ -10,7 +10,7 @@
   var EXTRA_FAQS = [
     {
       q: 'Can I pay the Starter Build in instalments?',
-      a: 'Yes — 3 payments of $4,200 (KES 336K), no fees. The first instalment books the kickoff, the second lands at the mid-build checkpoint, the third on delivery. Same total as paying upfront; the option exists because SMB cashflow is real. Bigger programs default to milestone billing (30/40/30).'
+      a: 'Yes — 3 payments of $4,000 (KES 320K each), no fees. Total: $12,000 / KES 960,000, the same as paying upfront. The first instalment books the kickoff, the second lands at the mid-build checkpoint, and the third is due on delivery. Bigger programs default to milestone billing (30/40/30).'
     },
     {
       q: 'Is there a faster Needs Assessment option?',

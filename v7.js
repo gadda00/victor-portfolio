@@ -98,16 +98,16 @@
      Reduced motion: boot renders instantly (user-typed input is the
      user's own motion, so the shell stays fully functional).      */
   var BOOT_LINES = [
-    [{ t: '$ ', c: 'v7-p' }, { t: 'victor', c: 'v7-hl' }, { t: ' --status --production' }],
+    [{ t: '$ ', c: 'v7-p' }, { t: 'victor', c: 'v7-hl' }, { t: ' --portfolio --status' }],
     [{ t: '\u25CF ', c: 'v7-ok' }, { t: 'keja.app', c: 'v7-hl' },
-      { t: ' \u00B7 87+ listings \u00B7 12 counties' }],
+      { t: ' \u00B7 87+ listings \u00B7 12 counties \u00B7 public trial' }],
     [{ t: '\u25CF ', c: 'v7-ok' }, { t: 'tapi learn', c: 'v7-hl' },
-      { t: ' \u00B7 11K+ learners \u00B7 38 countries' }],
+      { t: ' \u00B7 11K+ client-reported platform learners; not AI-attributed \u00B7 38 countries' }],
     [{ t: '\u25CF ', c: 'v7-ok' }, { t: 'languages', c: 'v7-hl' }, { t: ' ' },
       { t: 'EN \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 ', c: 'v7-spark' },
       { t: 'SW \u2588\u2588\u2588\u2588\u2588 ', c: 'v7-spark' },
       { t: 'FR \u2588\u2588\u2588\u2588\u2588\u2586', c: 'v7-spark' }],
-    [{ t: '\u2713 ', c: 'v7-ok' }, { t: '13 systems designed, built & shipped', c: 'v7-hl' }]
+    [{ t: '\u2713 ', c: 'v7-ok' }, { t: '16 projects documented · one in development', c: 'v7-hl' }]
   ];
   var SHELL_HINT = [
     { t: '\u2014 interactive \u00B7 type ', c: 'v7-d' },
@@ -141,7 +141,7 @@
           { t: pad('whoami') + 'who is victor', c: 'v7-d' },
           { t: pad('projects') + 'flagship systems (alias: ls)', c: 'v7-d' },
           { t: pad('stack') + 'tools I ship with', c: 'v7-d' },
-          { t: pad('metrics') + 'numbers from production', c: 'v7-d' },
+          { t: pad('metrics') + 'project numbers with context', c: 'v7-d' },
           { t: pad('contact') + 'reach me', c: 'v7-d' },
           { t: pad('book') + 'open the scheduler', c: 'v7-d' },
           { t: pad('theme') + 'toggle dark / light', c: 'v7-d' },
@@ -159,9 +159,9 @@
       },
       'projects': function () {
         return [
-          [{ t: '\u25CF ', c: 'v7-ok' }, { t: 'keja.app', c: 'v7-hl' }, { t: ' — AI real-estate platform \u00B7 87+ listings \u00B7 12 counties' }],
-          [{ t: '\u25CF ', c: 'v7-ok' }, { t: 'tapi learn', c: 'v7-hl' }, { t: ' — AI learning product \u00B7 11K+ learners \u00B7 38 countries' }],
-          [{ t: '\u25CF ', c: 'v7-ok' }, { t: 'firstlight', c: 'v7-hl' }, { t: ' — geo-AI decision layer for disaster response' }],
+          [{ t: '\u25CF ', c: 'v7-ok' }, { t: 'keja.app', c: 'v7-hl' }, { t: ' — AI real-estate platform \u00B7 public trial \u00B7 87+ listings \u00B7 12 counties' }],
+          [{ t: '\u25CF ', c: 'v7-ok' }, { t: 'tapi learn', c: 'v7-hl' }, { t: ' — production learning product \u00B7 11K+ platform learners (client-reported; not AI-attributed) \u00B7 38 countries' }],
+          [{ t: '\u25CF ', c: 'v7-ok' }, { t: 'firstlight', c: 'v7-hl' }, { t: ' — disaster-response demo on simulated, provenance-labelled data' }],
           [{ t: '\u25CF ', c: 'v7-ok' }, { t: 'agentreplay', c: 'v7-hl' }, { t: ' — deterministic replay for agent QA (open source)' }],
           [{ t: '\u25CF ', c: 'v7-ok' }, { t: 'kilimopro', c: 'v7-hl' }, { t: ' — AI crop intelligence for Kenyan farmers' }],
           [{ t: '+ 8 more → /projects/', c: 'v7-d' }]
@@ -177,9 +177,9 @@
       },
       'metrics': function () {
         return [
-          [{ t: '13', c: 'v7-hl' }, { t: ' systems designed, built & shipped' }],
-          [{ t: '11K+', c: 'v7-hl' }, { t: ' learners on a shipped client product' }],
-          [{ t: '87+', c: 'v7-hl' }, { t: ' live listings · ' }, { t: '12', c: 'v7-hl' }, { t: ' counties' }],
+          [{ t: '16', c: 'v7-hl' }, { t: ' projects documented · one in development' }],
+          [{ t: '11K+', c: 'v7-hl' }, { t: " learners on ACLA's platform (client-reported; not AI-attributed)" }],
+          [{ t: '87+', c: 'v7-hl' }, { t: ' listings in Keja AI public trial · ' }, { t: '12', c: 'v7-hl' }, { t: ' counties' }],
           [{ t: 'EN · FR · SW', c: 'v7-hl' }, { t: ' multilingual delivery' }]
         ];
       },
@@ -299,7 +299,7 @@
         ['victor@production', ''],
         ['OS:      ', 'Production AI'],
         ['Host:    ', 'Nairobi, KE'],
-        ['Uptime:  ', '13 systems shipped'],
+        ['Work:    ', '16 projects documented'],
         ['Shell:   ', 'vnd-sh v9'],
         ['Lang:    ', 'EN / SW / FR'],
         ['Stack:   ', 'RAG · agents · evals'],

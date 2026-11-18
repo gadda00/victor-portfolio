@@ -15,7 +15,7 @@
   var WA_NUMBER = '254724346971';
   var REVISION_RATE = 200; // USD/hr (matches the contract generator)
 
-  /* ── Package defaults (mirror services/data.json v1.3) ── */
+  /* ── Package defaults (mirror services/data.json v1.7.0) ── */
   var PACKAGES = {
     audit: {
       name: 'Needs Assessment', total: 2500, monthly: 0, timeline: '1–2 weeks',
@@ -71,9 +71,9 @@
   };
 
   var WHY_DEFAULT = [
-    '6 production AI systems shipped — case studies with numbers, not promises',
-    'Tapi Learn (client product): 11K+ learners across 38 countries, EN·FR·SW',
-    'KilimoPRO: 22+ data sources, 91% on-device CV accuracy, offline-first',
+    'Selected client and independent projects — status, evidence scope, and limitations are clearly labeled',
+    'Tapi Learn: multilingual AI layer for ACLA; client-reported platform reach of 11K+ across 38 countries (not AI-attributed), EN·FR·SW',
+    'KilimoPRO: open-source agricultural-AI prototype for low-connectivity workflows; field reach and model validation are not claimed',
     'Real math, not wrappers — Holt-Winters, GARCH, OLS running in production'
   ];
 
@@ -218,7 +218,7 @@
         '</div>' +
         (monthly > 0 ? '<div class="mth">Optional support retainer: <b>' + money(monthly, 'USD') + '/mo</b> (≈ ' + money(kesMonthly, 'KES') + '/mo) — monitoring, enhancements, analytics, support. Cancel with 30 days notice.</div>' : '') +
         (total > 0 ? '<table class="pr-sched"><thead><tr><th>Payment schedule</th><th style="text-align:right">Amount</th></tr></thead><tbody>' + schedRows + '</tbody></table>' : '') +
-        '<p class="pr-fine">Payment methods: M-Pesa (Paybill 4071186 — account = invoice number), Flutterwave, Stripe. Invoices due within 7 days. Figures exclude applicable taxes (e.g. 16% VAT where required). Additional revisions beyond the package: USD $' + REVISION_RATE + '/hour.</p>' +
+        '<p class="pr-fine">KES equivalents are indicative at the editable planning rate of ' + esc(state.fx || 80) + ' KES/USD and are not live exchange quotes; the agreed currency and amount are confirmed in writing. Payment methods: M-Pesa (Paybill 4071186 — account = invoice number), Flutterwave, Stripe. Invoices due within 7 days. Figures exclude applicable taxes (e.g. 16% VAT where required). Additional revisions beyond the package: USD $' + REVISION_RATE + '/hour.</p>' +
       '</div>' +
 
       '<h2 class="pr-sec">' + (state.understanding ? '7' : '6') + ' · Why this will work</h2>' + whyHtml +

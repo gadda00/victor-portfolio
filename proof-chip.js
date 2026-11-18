@@ -1,15 +1,27 @@
 /* ═════════════════════════════════════════════════════════
  * Hero proof chip (v18 → v19) — victorndunda.com homepage
- * Reads /projects/projects.json, gathers LIVE projects (priority,
- * liveUrl set, not archived) and cycles through them with a soft
- * crossfade every 5s. Reduced motion: static first project.
+ * Reads /projects/projects.json, gathers publicly linked projects and cycles
+ * through them with a soft crossfade every 5s. Status text distinguishes
+ * production, trial, demo and other public work; a live URL is not treated as
+ * proof of production status. Reduced motion: static first project.
  * Silent no-op when fetch fails — the chip simply stays hidden.
  * ═════════════════════════════════════════════════════════ */
 (function () {
   'use strict';
   var REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function statusLabel(p) {
+    var status = String(p.status || '').toLowerCase();
+    if (status === 'trial') return 'public trial';
+    if (status === 'demo') return 'public demo';
+    if (status === 'production') return 'in production';
+    if (status === 'shipped') return 'shipped';
+    if (status === 'active') return p.liveUrl ? 'public site' : 'active project';
+    if (status === 'dev') return 'in development';
+    return 'portfolio project';
+  }
   function label(p) {
-    return p.name + (p.tagline ? ' — ' + String(p.tagline).slice(0, 60) : '');
+    var note = p.id === 'firstlight' && p.status === 'demo' ? ' · simulated data' : '';
+    return p.name + ' · ' + statusLabel(p) + note + (p.tagline ? ' — ' + String(p.tagline).slice(0, 46) : '');
   }
   function init() {
     var chip = document.getElementById('heroProofChip');

@@ -24,7 +24,7 @@
   // ─── Init ──────────────────────────────────────────────────
   async function init() {
     try {
-      const resp = await fetch('/services/data.json?v=1.4');
+      const resp = await fetch('/services/data.json?v=1.7.0');
       if (!resp.ok) throw new Error('Failed to load services data');
       DATA = await resp.json();
       renderAll();
@@ -178,7 +178,7 @@
         revision: '2 revision rounds', support: '30 days post-launch support included',
         sla: 'Best-effort fixes in care plan', integrations: '1 workflow integration (WhatsApp, email, or CRM)',
         compliance: 'Kenya DPA data-handling review', handover: 'Docs + evaluation suite + observability baseline',
-        payment: '50% deposit · 50% on delivery — or 3 instalments of $4,200'
+        payment: '50% deposit · 50% on delivery — or 3 instalments of $4,000 (same total)'
       },
       growth: {
         revision: '3 revision rounds', support: 'Care plan with named engineer',
@@ -214,7 +214,7 @@
           <tbody>${body}</tbody>
         </table>
       </div>
-      <p class="cmp-note">Starter instalments: 3 × $4,200 (KES 336K) — no fees, first before kickoff. Care plans cancel anytime; Big Project care saves 10% billed quarterly.</p>
+      <p class="cmp-note">Starter instalments: 3 × $4,000 (KES 320K each; same $12,000 / KES 960K total) — no fees, first before kickoff. Care plans cancel anytime; Big Project care saves 10% billed quarterly.</p>
     `;
   }
 
@@ -265,6 +265,7 @@
               <div style="font-size:0.75rem;color:var(--text-dim);text-transform:uppercase;letter-spacing:0.08em;font-weight:700;margin-bottom:0.5rem">💬 Testimonial</div>
               <p style="font-style:italic;color:var(--text);font-size:0.8125rem;line-height:1.6;margin-bottom:0.5rem">"${esc(c.testimonial.quote)}"</p>
               <div style="font-size:0.75rem;color:var(--text-muted)">— <strong>${esc(c.testimonial.name)}</strong>, ${esc(c.testimonial.role)}, ${esc(c.testimonial.location)}</div>
+              ${c.testimonial.note ? `<p style="font-size:0.7rem;color:var(--text-muted);line-height:1.5;margin:0.65rem 0 0">${esc(c.testimonial.note)}</p>` : ''}
             </div>
           ` : ''}
         </div>

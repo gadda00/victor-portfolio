@@ -4,7 +4,7 @@
       "id": "keja-ai",
       "name": "Keja AI",
       "tagline": "Real-estate intelligence & trust infrastructure for African property",
-      "description": "Client platform for CHACADOM INVESTMENTS: one ecosystem covering the full transaction lifecycle — Discover, Verify, Analyse, Finance, Invest, Transact, Manage. Verified titles & documents, investment scoring on every listing, market data, tokenized assets, and the 'Ask Keja AI' assistant, with dedicated workspaces for buyers, sellers, landlords, tenants, investors, developers, banks, and institutions. Live in public trial at keja.app. Nominated for an Africa AI Future Award (ceremony 27 Nov 2026, Nairobi).",
+      "description": "Client platform for CHACADOM INVESTMENTS with a seven-stage lifecycle, stakeholder workspaces, listing scores, document tools and an AI assistant. Public trial at keja.app. October 2026 inventory and Trust Score figures are project-reported platform snapshots, not independently audited or attributed to AI outcomes. An award nomination is reported on the case-study page; no award win is claimed.",
       "category": "Client Work",
       "status": "trial",
       "featured": true,
@@ -24,16 +24,16 @@
       "metrics": {
         "lifecycle": "7 stages — Discover → Manage",
         "workspaces": "8 stakeholder types",
-        "listings": "87+ live (Oct 2026)",
-        "trust": "70 with Trust Score ≥ 80",
-        "counties": "12 Kenyan counties",
-        "award": "Africa AI Future Awards nominee"
+        "listings": "87+ live listings (project-reported public-trial snapshot, Oct 2026)",
+        "trust": "70 above platform-defined Trust Score ≥ 80 (project-reported; not independent certification)",
+        "counties": "12 (project-reported platform snapshot, Oct 2026)",
+        "award": "Award nomination reported; nomination, not a win"
       },
       "visual": "building",
       "accentColor": "#38bdf8",
       "icon": "🏢",
-      "badge": "Client Platform · Award Nominee",
-      "badgeClass": "award",
+      "badge": "Client Platform · Public Trial",
+      "badgeClass": "client",
       "links": [
         {
           "label": "Live Platform",
@@ -41,13 +41,13 @@
           "type": "primary"
         }
       ],
-      "role": "Client engagement for CHACADOM INVESTMENTS — built the AI assistant, investment scoring, and verification tooling"
+      "role": "Client engagement for CHACADOM INVESTMENTS — built the AI assistant, investment scoring and verification tooling"
     },
     {
       "id": "firstlight",
       "name": "FirstLight",
       "tagline": "Geo-AI decision layer for disaster response — damage & flood detection, H3 priority zoning, grounded sitreps",
-      "description": "From raw imagery to a prioritized, routable response map — for the first six hours after a disaster. Fuses simulated damage & flood detections with road networks, population grids, and critical facilities: Uber H3 need-score zoning (tunable weights), Dijkstra routing on the post-event graph, hospital isochrones, isolation analysis, a human-in-the-loop review queue for low-confidence detections, and provenance-labeled, hash-verified situation reports. Fully client-side demo platform — every artifact is procedurally simulated and labeled with its provenance; no operational data is processed.",
+      "description": "From imagery to a prioritized response map for a disaster-response demo. Fuses procedurally simulated damage and flood detections with road networks, population grids and facilities, then demonstrates H3 zoning, routing, isochrones and human review. Every artifact is simulated and provenance-labeled; FNV-1a is non-cryptographic and does not establish tamper evidence. No operational data is processed.",
       "category": "AI Platform",
       "status": "demo",
       "featured": true,
@@ -66,7 +66,7 @@
       "metrics": {
         "zoning": "H3 res-8 need scoring",
         "routing": "Dijkstra + isochrones",
-        "sitreps": "FNV-1a hash-verified",
+        "sitreps": "provenance-labeled; FNV-1a does not establish tamper evidence",
         "data": "simulated, provenance-labeled"
       },
       "visual": "geo-hex",
@@ -97,8 +97,8 @@
     {
       "id": "tapi-learn",
       "name": "Tapi Learn (ACLA)",
-      "tagline": "Multilingual AI learning product — 11K+ learners (client-reported), 38 countries",
-      "description": "Client engagement for ACLA: a free, Africa-built, multilingual mobile learning platform for climate leadership. Built the 24/7 AI Career Coach (CV reviews, interview prep, career advice), the multilingual NLP pipeline (English · Français · Kiswahili), personalized learning recommendations, and the opportunities board. Live at acla.io/tapi-learn.",
+      "tagline": "Multilingual AI learning product — client-reported platform reach: 11K+, 38 countries",
+      "description": "Client engagement for ACLA: a free, Africa-built, multilingual mobile learning platform for climate leadership. Built the AI Career Coach, multilingual NLP pipeline (English · Français · Kiswahili), personalized recommendations, and opportunities board. ACLA reports platform-wide reach and rating figures; they are not attributed to AI features. Public product link: acla.io/tapi-learn.",
       "category": "Client Work",
       "status": "production",
       "featured": true,
@@ -115,9 +115,9 @@
         "Mobile"
       ],
       "metrics": {
-        "learners": "11,000+ (client-reported, Oct 2026)",
-        "countries": "38",
-        "rating": "4.8/5 (client-reported)",
+        "learners": "11,000+ platform-wide (client-reported; not AI-attributed, Oct 2026)",
+        "countries": "38 (platform-wide)",
+        "rating": "4.8/5 platform-wide (client-reported; not AI-attributed)",
         "languages": "EN · FR · SW"
       },
       "visual": "spark-line",
@@ -132,13 +132,13 @@
           "type": "primary"
         }
       ],
-      "role": "AI engineer for client ACLA — built the 24/7 AI Career Coach, the multilingual NLP pipeline (EN·FR·SW), and the recommendation engine"
+      "role": "AI engineer for client ACLA — built the on-demand AI Career Coach, multilingual NLP pipeline (EN·FR·SW), and recommendation engine"
     },
     {
       "id": "kip-college-system",
       "name": "KIP College System",
       "tagline": "One platform for a whole college — admissions, student portal, lecturer workspace, admin console & an AI study assistant",
-      "description": "Website + management platform for Kitui Institute of Professionals (KIP College): public site, online admissions with reference numbers, student portal (fees, results, timetable, materials), lecturer workspace (rosters, marks draft→publish), admin console (students, applications, courses, finance, results moderation, CMS) and an AI study assistant. Live public demo on Vercel with a labelled demo dataset (3 campuses, 28 courses, 12 students). Next.js 16, TypeScript strict, Tailwind 4 + shadcn/ui, Prisma, PostgreSQL in production / SQLite in dev. Unit tests (money math, grading, rate limiting) + 24 integration smoke checks.",
+      "description": "Website and management platform for Kitui Institute of Professionals (KIP College): public site, online admissions, student portal, lecturer workspace, admin console and AI study-assistant capability. Public Vercel demo uses a labelled dataset (3 campuses, 28 courses, 12 students). Repository counts describe implementation/test artifacts, not student adoption or academic outcomes. PostgreSQL is configured for deployment; SQLite is used in development.",
       "category": "Client Work",
       "status": "demo",
       "featured": false,
@@ -158,7 +158,7 @@
       "metrics": {
         "surfaces": "5 — public · admissions · student · lecturer · admin",
         "demoData": "3 campuses · 28 courses · 12 students (labelled demo dataset)",
-        "tests": "unit (money, grading, rate-limit) + 24 integration checks",
+        "tests": "unit tests plus 24 repository-listed integration smoke checks (snapshot; current CI may change)",
         "db": "22 auto-provisioned tables"
       },
       "visual": "architecture",
@@ -184,7 +184,7 @@
       "id": "kingston-branding",
       "name": "Kingston Printing & Branding",
       "tagline": "Full-stack e-commerce for a Nairobi print shop — live product customizer, M-Pesa checkout & order tracking",
-      "description": "E-commerce platform for Kingston Printing & Branding, a print shop in Nairobi (Mulimall Building): customers customize t-shirts, hoodies, banners and business cards online — colours, sizes, materials, logo upload with live preview — then pay via M-Pesa STK Push or Till Number and track the order through a shareable status page (Pending → Confirmed → In Production → Ready → Delivered). Admin dashboard manages orders, products and settings. Next.js 16, Prisma, NextAuth, Netlify Blobs (dual-storage: orders and messages persist with no external database). Delivered to the client; the live URL in the README returned 404 when last checked (11 Nov 2026) — source public on GitHub.",
+      "description": "E-commerce platform for Kingston Printing & Branding in Nairobi: product customization and previews, M-Pesa checkout, order tracking, and an admin dashboard. Next.js 16, Prisma, NextAuth and Netlify Blobs. The described setup uses bundled SQLite and managed Netlify Blobs without a separately provisioned database server; hosting/storage can still incur fees. Delivered to the client; the README URL returned 404 when checked 11 Nov 2026, while source remains public.",
       "category": "Client Work",
       "status": "shipped",
       "featured": false,
@@ -204,7 +204,7 @@
         "payments": "M-Pesa STK Push + Till Number",
         "customizer": "live preview — colours, sizes, logo upload",
         "orders": "5-stage tracking, shareable links",
-        "storage": "Prisma catalog + Netlify Blobs orders"
+        "storage": "Bundled SQLite catalog + managed Netlify Blobs; no separate database server described"
       },
       "visual": "workflow",
       "accentColor": "#818cf8",
@@ -223,8 +223,8 @@
     {
       "id": "agentreplay",
       "name": "AgentReplay",
-      "tagline": "Deterministic replay for AI agents — zero model calls",
-      "description": "Deterministic replay and counterfactual debugging for AI agents. Captures every LLM call, tool response, clock read, and RNG draw — then replays the run bit-exact with zero model calls. 0.67% overhead and 100% reproduction fidelity on the synthetic validation set; 99 tests. LangGraph-first. Backed by a research whitepaper.",
+      "tagline": "Replay recorded agent runs; hybrid branches may call live models",
+      "description": "MIT-licensed open-source replay and counterfactual debugging. Pure replay serves captured interactions without new model calls; hybrid branches may call live models. Project materials report byte-identical replay on 12 synthetic validation tasks and 0.67% recording overhead. Artifacts, execution conditions and benchmark details are not published here; no general-fidelity, competitor or production-impact claim is made.",
       "category": "Open-Source · Developer Tools",
       "status": "shipped",
       "featured": true,
@@ -266,19 +266,20 @@
           "type": "secondary"
         },
         {
-          "label": "Whitepaper",
+          "label": "Engineering note",
           "url": "/blog/articles/agentreplay-deterministic-replay.html",
           "type": "secondary"
         }
       ],
       "highlights": [
-        "0.67% overhead, 100% reproduction fidelity",
-        "99 tests, MIT-licensed",
-        "Counterfactual mutation + CI regression corpus",
-        "LangGraph-first with adapters for OpenAI, Anthropic, CrewAI, AutoGen",
-        "Backed by a research whitepaper"
+        "Pure replay uses stored interactions without new model calls; hybrid branches may call live models",
+        "Project materials report byte-identical replay on 12 synthetic tasks; this is not a general fidelity guarantee",
+        "Project-reported 0.67% recording overhead; workload and measurement details are not published here",
+        "MIT-licensed open-source project; no client-adoption or production-impact claim",
+        "Counterfactual mutation and CI regression workflow",
+        "LangGraph-first with adapters for OpenAI, Anthropic, CrewAI and AutoGen"
       ],
-      "role": "Creator & maintainer — research-backed, MIT-licensed (2026–present)",
+      "role": "Creator & maintainer — MIT-licensed open-source project (2026–present)",
       "ghStats": {
         "stars": 2,
         "forks": 0,
@@ -291,8 +292,8 @@
     {
       "id": "verxlite",
       "name": "Verxlite",
-      "tagline": "Universal AI workflow agent for sales & ops",
-      "description": "A universal AI workflow agent for sales & ops teams. Automates post-meeting followups, lead assignment, support triage, approval routing, and weekly summaries across Gmail, Google Calendar, and HubSpot. Multi-tenant SaaS with real auth, OAuth, encrypted tokens, Celery workers, and Langfuse observability. Shipped with a transparent 281-defect code review and full P0/P1 remediation — 83 backend tests passing.",
+      "tagline": "Open-source workflow automation for sales and operations teams",
+      "description": "Open-source workflow automation for sales and operations teams. The v0.1.0 repository describes Gmail, Google Calendar and HubSpot workflows, OAuth, encrypted tokens, Celery and Langfuse. A public repository review is linked; user adoption and business-impact results are not reported. Test counts and current CI status may change.",
       "category": "SaaS · Sales & Ops",
       "status": "active",
       "featured": true,
@@ -345,14 +346,14 @@
         }
       ],
       "highlights": [
-        "Multi-tenant SaaS with real auth (JWT + Clerk)",
+        "Multi-tenant SaaS implementation with JWT and Clerk integration",
         "Google Workspace + HubSpot OAuth with token refresh",
         "Fernet encryption for tokens at rest",
-        "Langfuse observability for every workflow step",
-        "281-defect code review + full P0/P1 remediation",
-        "83 backend tests, CI/CD all green"
+        "Langfuse workflow tracing integration",
+        "Public repository review with P0/P1 remediation described; user impact not reported",
+        "Repository test count is a snapshot; check current CI"
       ],
-      "role": "Builder & maintainer — self-initiated SaaS build with a public 281-defect code review",
+      "role": "Builder & maintainer — self-initiated open-source SaaS project with a public code review",
       "ghStats": {
         "stars": 0,
         "forks": 0,
@@ -371,9 +372,9 @@
     {
       "id": "fraud-detection-system",
       "name": "Fraud Detection System",
-      "tagline": "Enterprise-grade real-time fraud scoring in Go",
-      "description": "A real-time transaction fraud scoring engine in Go — 7 statistical detectors (Z-Score, IQR, Velocity, Geo-Distance, Device Fingerprint, Merchant Risk, Behavioral Anomaly) fused by a weighted-vote ensemble, calibrated by logistic regression, overlaid with a deterministic rules engine. Scores in ~33 µs per transaction; validated on 1,000 labelled transactions with the methodology published alongside the code. Full case-management workflow, RBAC auth, Prometheus metrics, OTel tracing, and Slack alerts. 84% recall, 1.37% false-positive rate. Built for PCI-DSS / PSD2 / GDPR Article 22 compliance.",
-      "category": "Enterprise · Fintech",
+      "tagline": "Open-source Go fraud-scoring implementation",
+      "description": "Open-source Go fraud-scoring project with seven statistical detectors, a weighted ensemble, logistic calibration, deterministic rules, case management, RBAC, Prometheus, and OpenTelemetry. The project reports 84% recall and 1.37% false-positive rate on 1,000 labelled transactions; its case study notes that benchmark environment, data composition and validation details are not fully specified there. Deployment examples do not establish a live financial-institution deployment or PCI-DSS, PSD2, or GDPR certification.",
+      "category": "Data Science · Open Source",
       "status": "active",
       "featured": true,
       "priority": 7,
@@ -406,7 +407,7 @@
       "visual": "architecture-wireframe",
       "accentColor": "#ef4444",
       "icon": "🛡️",
-      "badge": "Open-Source · Regulated-Grade Fintech",
+      "badge": "Open-Source · Fraud Scoring",
       "badgeClass": "fraud",
       "links": [
         {
@@ -427,10 +428,9 @@
       ],
       "highlights": [
         "7 statistical detectors with weighted-vote ensemble",
-        "~33 µs per-transaction scoring latency",
-        "84% recall, 1.37% false-positive rate",
+        "Project-reported evaluation: 84% recall, 1.37% false-positive rate on 1,000 labelled transactions",
         "Full case management + RBAC + Prometheus + OTel",
-        "Designed for PCI-DSS / PSD2 / GDPR Article 22 — formal compliance is deployment-specific",
+        "Deployment examples are not evidence of a live deployment or regulatory certification",
         "Postgres + Kafka + Stripe + Email/SMS + Grafana + retraining pipeline"
       ],
       "role": "Builder — self-initiated; code and methodology public",
@@ -472,7 +472,7 @@
       "id": "busara-ai",
       "name": "Busara AI",
       "tagline": "Multi-agent data intelligence platform",
-      "description": "A multi-agent data intelligence PWA running a multi-agent system across a 6-stage parallel DAG pipeline (v7.0). Ingest → Engineer → Detect → Forecast → Infer → Report. Real statistical algorithms, not wrapper code. Live at busaraai.com with a Free → Pro → Team → Enterprise tier (99.9% SLA target).",
+      "description": "Owned data-intelligence product with multi-agent orchestration across a six-stage DAG, built-in forecasting/regression/clustering methods, and a PWA interface. Live at busaraai.com. This portfolio reports an internal latency comparison but does not publish its sample size, environment or measurement protocol; product usage scale is not reported here.",
       "category": "AI Platform",
       "status": "production",
       "featured": true,
@@ -517,10 +517,10 @@
         }
       ],
       "highlights": [
-        "50 AI agents across 6 parallel DAG stages",
-        "Real statistical algorithms (Holt-Winters, OLS, K-Means++, GARCH)",
-        "4 pricing tiers with 99.9% SLA target",
-        "Africa Market Intelligence agent (M-Pesa, AfCFTA, forex)"
+        "Six-stage multi-agent DAG pipeline described in the case study",
+        "Built-in methods include Holt-Winters, OLS, K-Means++ and GARCH",
+        "Four product tiers; the 99.9% uptime figure is an objective, not measured service performance",
+        "Live owned product at busaraai.com; usage volume not reported here"
       ],
       "role": "Creator & lead engineer — designed and built end-to-end (2023–present)",
       "caseStudy": "/projects/busara-ai/"
@@ -528,8 +528,8 @@
     {
       "id": "kilimopro",
       "name": "KilimoPRO",
-      "tagline": "AI agricultural intelligence for 8 IGAD countries",
-      "description": "AI-powered agricultural intelligence for smallholder farmers across 8 IGAD countries — a 300M+ person market. On-device crop disease detection (TFLite) for 15 crops, market forecasting with GARCH/VaR, multi-LLM advisory council in Swahili + English, 9 free keyless API endpoints, SMS webhook for feature phones. $0/month to operate on free data sources.",
+      "tagline": "Open-source agricultural AI prototype for low-connectivity workflows",
+      "description": "Open-source agricultural AI prototype exploring on-device crop-disease detection, agricultural data references and low-connectivity workflows. Its stated country scope and crop classes describe project design/materials, not farmer reach or field validation. Hosting, model calls and SMS may incur costs; no all-in $0/month operating cost is claimed.",
       "category": "Agricultural AI",
       "status": "active",
       "featured": true,
@@ -581,11 +581,11 @@
         }
       ],
       "highlights": [
-        "A 300M+ person market across 8 IGAD countries",
-        "On-device crop disease detection for 15 crops (TFLite)",
-        "GARCH/VaR market price forecasting",
-        "Multi-LLM advisory council in Swahili + English",
-        "$0/month operating cost — all data sources free"
+        "Designed for low-cost Android and intermittent connectivity; field reliability is not reported",
+        "15 crop classes listed in project materials; evaluation details not published here",
+        "22 data sources referenced by the project; availability is not independently audited",
+        "GARCH/VaR market-price forecasting components",
+        "Multi-LLM advisory prototype; no farmer adoption metric is claimed"
       ],
       "role": "Creator & lead engineer — open-sourced; designed for East African smallholders",
       "ghStats": {
@@ -603,8 +603,8 @@
     {
       "id": "intelliflow",
       "name": "IntelliFlow",
-      "tagline": "33-agent self-evolving multi-agent platform",
-      "description": "33-agent self-evolving multi-agent data intelligence platform. 7-stage pipeline (Ingest → Engineer → Detect → Forecast → Infer → Cluster → Report) with trajectory-based learning inspired by the AReaL paper. Turborepo monorepo, Next.js 15, TypeScript, 18 passing tests.",
+      "tagline": "Open-source multi-agent research platform",
+      "description": "Open-source multi-agent research platform with a seven-stage workflow and trajectory-feedback prompt updates inspired by the AReaL paper. The repository describes 33 agent components; test count and current CI status are not reported here. The project is described as a foundation for Busara AI, but component transfer and measured task-performance gains are not detailed.",
       "category": "AI Platform",
       "status": "active",
       "featured": false,
@@ -614,8 +614,8 @@
       "repo": "https://github.com/gadda00/IntelliFlow",
       "technologies": [
         "TypeScript",
-        "Multi-Agent",
-        "Self-Evolving",
+        "Multi-Agent Research",
+        "Trajectory Feedback",
         "Turborepo",
         "Next.js 15"
       ],
@@ -646,12 +646,12 @@
         }
       ],
       "highlights": [
-        "33 specialized agents in a 7-stage pipeline",
-        "Trajectory-based learning inspired by AReaL",
+        "33 agent components described in the repository; count is not a performance result",
+        "Trajectory-feedback prompt-update mechanism inspired by AReaL",
         "Turborepo monorepo with Next.js 15",
-        "Foundation of the Busara AI platform"
+        "Described as a Busara AI foundation; transfer scope is not itemized"
       ],
-      "role": "Builder — the open-source foundation beneath Busara AI",
+      "role": "Builder — open-source research platform described as a foundation for Busara AI",
       "ghStats": {
         "stars": 1,
         "forks": 0,
@@ -669,7 +669,7 @@
       "id": "eco-africa-awards",
       "name": "Eco Africa Awards",
       "tagline": "Awards platform for African climate leadership — an initiative of ACLA",
-      "description": "The awards platform celebrating climate leadership across Africa — an initiative of ACLA, the organization behind Tapi Learn. Built with Next.js, Three.js and AI; the platform shipped to ACLA and the source is public on GitHub.",
+      "description": "Client-engagement project for ACLA: an awards platform for African climate leadership, with a public source repository. The portfolio lists Next.js, Three.js and AI, but does not detail the specific AI/3D features or link a live public experience. Launch status and user outcomes are not established by this page.",
       "category": "Client Work",
       "status": "active",
       "featured": false,
@@ -707,8 +707,9 @@
         }
       ],
       "highlights": [
-        "Client engagement — an ACLA initiative",
-        "Next.js + Three.js awards platform"
+        "Client engagement for an ACLA initiative",
+        "Public source repository; no live demo linked here",
+        "Specific AI/Three.js feature scope and audience outcomes are not detailed on this page"
       ],
       "ghStats": {
         "stars": 0,
@@ -725,8 +726,8 @@
     {
       "id": "financial-forecasting-suite",
       "name": "Financial Forecasting Suite",
-      "tagline": "Production-grade time series forecasting toolkit",
-      "description": "Production-grade time series forecasting toolkit for financial metrics. Holt-Winters, ARIMA/SARIMA, Prophet-style decomposition, ensemble forecasting with automatic model selection. 87.3% mean accuracy (1-MAPE) across 12 financial metrics with 12–24 month forecast horizons (from delivered client systems).",
+      "tagline": "Open-source time-series forecasting toolkit",
+      "description": "Open-source time-series toolkit with Holt-Winters, ARIMA/SARIMA, decomposition and ensemble methods. The project reports an 87.3% mean 1-MAPE score across 12 financial metrics and 12–24 month horizons; dataset, baseline, split protocol, per-series results and uncertainty are not published on the case-study page. The page describes use in Busara AI's forecasting stage without quantifying impact.",
       "category": "Data Science",
       "status": "shipped",
       "featured": false,
@@ -751,8 +752,8 @@
       "visual": "chart-line",
       "accentColor": "#10b981",
       "icon": "📊",
-      "badge": "Client Work · Quant Finance",
-      "badgeClass": "kilimo",
+      "badge": "Open-Source · Data Science",
+      "badgeClass": "research",
       "links": [
         {
           "label": "GitHub",
@@ -766,12 +767,12 @@
         }
       ],
       "highlights": [
-        "87.3% mean accuracy (1-MAPE) across 12 metrics",
-        "Holt-Winters, ARIMA/SARIMA, Prophet-style decomposition",
+        "Project-reported mean score: 87.3% (1-MAPE); evaluation limits are disclosed in the case study",
+        "Holt-Winters, ARIMA/SARIMA and Prophet-style decomposition",
         "Automatic model selection + ensemble forecasting",
-        "12-24 month forecast horizons"
+        "Reported 12–24 month horizons; evaluation protocol is not independently documented here"
       ],
-      "role": "Built for retirement-benefits and fintech clients (2019–2022); open-sourced as a toolkit",
+      "role": "Open-source toolkit based on reported retirement-benefits and fintech forecasting work; client identities and project-date definitions are not stated here",
       "ghStats": {
         "stars": 0,
         "forks": 0,
@@ -786,8 +787,8 @@
     {
       "id": "customer-segmentation-engine",
       "name": "Customer Segmentation Engine",
-      "tagline": "RFM + K-Means + GMM for actionable segmentation",
-      "description": "RFM analysis + K-Means + Gaussian Mixture Models for actionable customer segmentation. 6 optimal clusters (silhouette 0.42), 89% month-over-month stability, 23% increase in targeted campaign response rate. Built for financial services with 3D PCA/t-SNE visualizations.",
+      "tagline": "RFM + K-Means + GMM evaluation workflow",
+      "description": "Open-source customer-segmentation project using RFM, K-Means and Gaussian Mixture Models. Project-reported cluster, stability and response-lift figures are offline evaluation results, not verified client or live-campaign outcomes; dataset, baseline and evaluation details are not published on the case-study page. Includes 3D PCA/t-SNE visualizations.",
       "category": "Data Science",
       "status": "shipped",
       "featured": false,
@@ -812,7 +813,7 @@
       "visual": "cluster-scatter",
       "accentColor": "#a855f7",
       "icon": "🎯",
-      "badge": "Client Work · Data Science",
+      "badge": "Open-Source · Data Science",
       "badgeClass": "verxlite",
       "links": [
         {
@@ -827,12 +828,12 @@
         }
       ],
       "highlights": [
-        "6 optimal clusters (silhouette 0.42)",
-        "89% month-over-month stability",
-        "23% lift in campaign response rate",
+        "Six clusters (silhouette 0.42) in project-reported offline evaluation",
+        "89% month-over-month stability (offline evaluation; limitations in case study)",
+        "23% response lift reported in offline evaluation; not a verified client outcome",
         "3D PCA/t-SNE visualizations"
       ],
-      "role": "Built for financial-services clients (2019–2022); open-sourced",
+      "role": "Open-source project; no named client deployment documented",
       "ghStats": {
         "stars": 0,
         "forks": 0,
@@ -930,5 +931,5 @@
       "icon": "📊"
     }
   ],
-  "lastUpdated": "2026-11-11"
+  "lastUpdated": "2026-11-15"
 }

@@ -4,19 +4,19 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Kingston Printing &amp; Branding Case Study — Print-Shop E-Commerce with M-Pesa | Victor Ndunda</title>
-<meta name="description" content="Full-stack e-commerce for a Nairobi print shop: live product customizer, M-Pesa STK Push / Till checkout, shareable order tracking and an admin dashboard. Next.js 16, Prisma, NextAuth, Netlify Blobs." />
+<meta name="description" content="Case study: Nairobi print-shop e-commerce with product customization, M-Pesa checkout and order tracking. Delivered project; public deployment is currently offline." />
 <meta name="author" content="Victor Ndunda" />
 <link rel="canonical" href="https://victorndunda.com/projects/kingston-branding/" />
 <meta property="og:type" content="article" />
 <meta property="og:title" content="Kingston Printing &amp; Branding Case Study — Print-Shop E-Commerce with M-Pesa" />
-<meta property="og:description" content="Full-stack e-commerce for a Nairobi print shop: live product customizer, M-Pesa STK Push / Till checkout, shareable order tracking and an admin dashboard. Next.js 16, Prisma, NextAuth, Netlify Blobs." />
-<meta property="og:url" content="https://victorndunda.com/projects/kip-college-system/" />
+<meta property="og:description" content="Case study: Nairobi print-shop e-commerce with product customization, M-Pesa checkout and order tracking. Delivered project; public deployment is currently offline." />
+<meta property="og:url" content="https://victorndunda.com/projects/kingston-branding/" />
 <meta property="og:site_name" content="Victor Ndunda" />
 <meta property="og:locale" content="en_US" />
 <meta property="og:image" content="https://victorndunda.com/og-image.png" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Kingston Printing &amp; Branding Case Study — Print-Shop E-Commerce with M-Pesa" />
-<meta name="twitter:description" content="Full-stack e-commerce for a Nairobi print shop: live product customizer, M-Pesa checkout, order tracking and an admin dashboard." />
+<meta name="twitter:description" content="Nairobi print-shop e-commerce with product customization, M-Pesa checkout and order tracking. Public deployment is currently offline." />
 <meta name="twitter:image" content="https://victorndunda.com/og-image.png" />
 <meta name="theme-color" content="#0a0e1a" />
 <meta name="color-scheme" content="dark light" />
@@ -35,7 +35,7 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Kingston Printing &amp; Branding Case Study — Print-Shop E-Commerce with M-Pesa",
-  "description": "Website + management platform for Kitui Institute of Professionals: admissions, student portal, lecturer workspace, admin console and an AI study assistant. Next.js 16, TypeScript, Prisma, PostgreSQL.",
+  "description": "Case study: Nairobi print-shop e-commerce with product customization, M-Pesa checkout and order tracking. The delivered public deployment is currently offline.",
   "author": { "@type": "Person", "name": "Victor Ndunda", "url": "https://victorndunda.com" },
   "publisher": { "@type": "Person", "name": "Victor Ndunda", "url": "https://victorndunda.com" },
   "mainEntityOfPage": "https://victorndunda.com/projects/kingston-branding/",
@@ -117,8 +117,8 @@
 <section class="cs-stats-band">
   <div class="cs-wrap cs-wrap-wide">
     <div class="cs-stats">
-      <div class="cs-stat"><div class="n">M-Pesa</div><div class="l">STK Push + Till Number checkout</div></div><div class="cs-stat"><div class="n">5</div><div class="l">order stages — Pending → Delivered</div></div><div class="cs-stat"><div class="n">0</div><div class="l">external DB setup — orders on Netlify Blobs</div></div><div class="cs-stat"><div class="n">2</div><div class="l">roles — storefront customers · admin staff</div></div>
-      <p class="cs-stat-note">Next.js 16 · Prisma · NextAuth · Netlify Blobs · M-Pesa (STK Push / Till) · Netlify.</p>
+      <div class="cs-stat"><div class="n">M-Pesa</div><div class="l">STK Push + Till Number checkout</div></div><div class="cs-stat"><div class="n">5</div><div class="l">order stages — Pending → Delivered</div></div><div class="cs-stat"><div class="n">0</div><div class="l">separate database server provisioned</div></div><div class="cs-stat"><div class="n">2</div><div class="l">roles — storefront customers · admin staff</div></div>
+      <p class="cs-stat-note">No separately provisioned database server in the described setup; Netlify Blobs and hosting remain managed services and may incur plan or usage fees.</p>
     </div>
   </div>
 </section>
@@ -154,7 +154,7 @@
 
         <h2><span class="sn">02</span> What I built</h2>
         <p><strong>Live product customizer.</strong> Customers pick colours, sizes and materials, upload their logo or photo, add custom text — and watch the preview update as they configure. No design round-trips, no “what did you mean?” phone calls.</p>
-        <p><strong>M-Pesa checkout.</strong> STK Push or Till Number payment — the two rails Nairobi customers actually use — with guest checkout (no account required to order) and a pickup-or-delivery choice.</p>
+        <p><strong>M-Pesa checkout.</strong> M-Pesa checkout offers STK Push or Till Number payment options, with guest checkout (no account required to order) and pickup-or-delivery choice.</p>
         <p><strong>Shareable order tracking.</strong> Every order gets a link with a five-stage status tracker — Pending → Confirmed → In Production → Ready → Delivered — so “is my order ready?” answers itself.</p>
         <p><strong>Admin dashboard.</strong> Staff manage orders, products and settings, and read contact messages — with the storefront catalog managed in Prisma.</p>
 
@@ -162,13 +162,13 @@
         <p><strong>Dual-storage on Netlify, zero database setup.</strong> The read-only product catalog ships with the build (Prisma + bundled SQLite), while customer orders and contact messages persist to Netlify Blobs — a managed key-value store. The admin dashboard merges both sources automatically, so the whole store runs on Netlify without provisioning or paying for a database server. For full write capability (editing products from the dashboard), the repo documents a clean switch to Postgres.</p>
 
         <h2><span class="sn">04</span> Where it stands</h2>
-        <p>The site was delivered and deployed for the client. The live URL recorded in the repository README (kingstonbranding.netlify.app) returned 404 when checked on 11 Nov 2026 — the deploy appears to be offline or renamed. The full source remains public on GitHub, and every claim on this page comes from that repository. I have not published the demo admin credentials anywhere on this site.</p>
+        <p>The site was delivered and deployed for the client. The live URL recorded in the repository README (kingstonbranding.netlify.app) returned 404 when checked on 11 Nov 2026 — the deploy appears to be offline or renamed. The full source remains public on GitHub. This page documents the delivered feature set; sales, conversion and order-volume results are not published. Demo admin credentials are not published on this site.</p>
 
         <div class="cs-cta">
           <h3>Want a store like this?</h3>
           <p>Book a free 30-minute scoping call. Bring your workflow or your data — you'll leave with an honest read on what's buildable, what it takes, and the smallest useful first step.</p>
           <div class="actions">
-            <a href="/book/" class="btn btn-primary" data-track="cta-book-case-kingston-branding">Book the free assessment</a>
+            <a href="/book/" class="btn btn-primary" data-track="cta-book-case-kingston-branding">Book a free 30-minute scoping call</a>
             <a href="https://github.com/gadda00/kingston-branding" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub ↗</a>
           </div>
           <div class="cs-next">

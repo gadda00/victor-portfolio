@@ -4,19 +4,19 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>AgentReplay Case Study — Deterministic Replay &amp; Counterfactual Debugging for AI Agents | Victor Ndunda</title>
-<meta name="description" content="How I built AgentReplay — record a live agent run once, replay it bit-exact with zero model calls. 0.67% overhead against a 5% budget, 100% reproduction fidelity (synthetic validation set), counterfactual branches, CI regression. MIT-licensed." />
+<meta name="description" content="Open-source AI-agent replay and counterfactual debugging. Project-reported 0.67% overhead; 100% fidelity on synthetic validation data. Benchmark scope is disclosed on the page; no client-impact result is claimed." />
 <meta name="author" content="Victor Ndunda" />
 <link rel="canonical" href="https://victorndunda.com/projects/agentreplay/" />
 <meta property="og:type" content="article" />
 <meta property="og:title" content="AgentReplay Case Study — Deterministic Replay &amp; Counterfactual Debugging for AI Agents" />
-<meta property="og:description" content="How I built AgentReplay — record a live agent run once, replay it bit-exact with zero model calls. 0.67% overhead against a 5% budget, 100% reproduction fidelity (synthetic validation set), counterfactual branches, CI regression. MIT-licensed." />
+<meta property="og:description" content="Open-source AI-agent replay and counterfactual debugging. Project-reported 0.67% overhead; 100% fidelity on synthetic validation data. Benchmark scope is disclosed on the page; no client-impact result is claimed." />
 <meta property="og:url" content="https://victorndunda.com/projects/agentreplay/" />
 <meta property="og:site_name" content="Victor Ndunda" />
 <meta property="og:locale" content="en_US" />
 <meta property="og:image" content="https://victorndunda.com/og-image.png" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="AgentReplay Case Study — Deterministic Replay &amp; Counterfactual Debugging for AI Agents" />
-<meta name="twitter:description" content="How I built AgentReplay — record a live agent run once, replay it bit-exact with zero model calls. 0.67% overhead against a 5% budget, 100% reproduction fidelity (synthetic validation set), counterfactual branches, CI regression. MIT-licensed." />
+<meta name="twitter:description" content="Open-source AI-agent replay and counterfactual debugging. Project-reported 0.67% overhead; 100% fidelity on synthetic validation data. Benchmark scope is disclosed on the page; no client-impact result is claimed." />
 <meta name="twitter:image" content="https://victorndunda.com/og-image.png" />
 <meta name="theme-color" content="#0a0e1a" />
 <meta name="color-scheme" content="dark light" />
@@ -35,7 +35,7 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "AgentReplay Case Study — Deterministic Replay &amp; Counterfactual Debugging for AI Agents",
-  "description": "How I built AgentReplay — record a live agent run once, replay it bit-exact with zero model calls. 0.67% overhead against a 5% budget, 100% reproduction fidelity (synthetic validation set), counterfactual branches, CI regression. MIT-licensed.",
+  "description": "Open-source AI-agent replay and counterfactual debugging. Project-reported 0.67% overhead; 100% fidelity on synthetic validation data. Benchmark scope is disclosed on the page; no client-impact result is claimed.",
   "author": { "@type": "Person", "name": "Victor Ndunda", "url": "https://victorndunda.com" },
   "publisher": { "@type": "Person", "name": "Victor Ndunda", "url": "https://victorndunda.com" },
   "mainEntityOfPage": "https://victorndunda.com/projects/agentreplay/",
@@ -107,18 +107,18 @@
     <p class="cs-lede">AI agents fail in ways normal software does not: nondeterministic model calls, hidden context drift, bugs that vanish when you try to reproduce them. AgentReplay closes that gap — bit-exact replay with zero model calls, plus counterfactual branching for the questions observability cannot answer.</p>
     <div class="cs-meta-row">
       <span class="cs-meta-chip"><strong>Role:</strong> Creator &amp; Maintainer</span>
-      <span class="cs-meta-chip"><strong>Status:</strong> Open source · MIT-licensed · 99 tests passing</span>
+      <span class="cs-meta-chip"><strong>Status:</strong> Open-source project · MIT-licensed</span>
       <span class="cs-meta-chip"><strong>Year:</strong> 2026</span>
     </div>
-    <div class="cs-actions"><a href="https://agentreplay.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Live Docs &amp; Demo ↗</a><a href="https://github.com/gadda00/agentreplay" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub ↗</a><a href="/blog/articles/agentreplay-deterministic-replay.html" class="btn btn-ghost">Research whitepaper</a></div>
+    <div class="cs-actions"><a href="https://agentreplay.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Live Docs &amp; Demo ↗</a><a href="https://github.com/gadda00/agentreplay" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub ↗</a><a href="/blog/articles/agentreplay-deterministic-replay.html" class="btn btn-ghost">Engineering note</a></div>
   </div>
 </header>
 
 <section class="cs-stats-band">
   <div class="cs-wrap cs-wrap-wide">
     <div class="cs-stats">
-      <div class="cs-stat"><div class="n">0.67%</div><div class="l">runtime overhead (vs 5% budget)</div></div><div class="cs-stat"><div class="n">100%</div><div class="l">reproduction fidelity</div></div><div class="cs-stat"><div class="n">0</div><div class="l">model calls on replay</div></div><div class="cs-stat"><div class="n">99</div><div class="l">tests passing</div></div>
-      <p class="cs-stat-note">Overhead measured against a 5% recording budget; incumbents range 0–15%. Validated on the synthetic validation set.</p>
+      <div class="cs-stat"><div class="n">0.67%</div><div class="l">project-reported runtime overhead</div></div><div class="cs-stat"><div class="n">100%</div><div class="l">fidelity on synthetic validation data</div></div><div class="cs-stat"><div class="n">0</div><div class="l">model calls on replay</div></div><div class="cs-stat"><div class="n">CI</div><div class="l">saved-run regression checks</div></div>
+      <p class="cs-stat-note">The 100% fidelity figure is limited to synthetic validation data, not live agent usage. The 0.67% overhead is project-reported; its workload, environment, sample size and measurement procedure are not published here. It is not an independently reproducible or competitor comparison.</p>
     </div>
   </div>
 </section>
@@ -130,7 +130,7 @@
       <aside class="cs-meta-rail" aria-label="Project facts">
         <div class="cs-rail-block">
           <h3>Client</h3>
-          <p>Open source — MIT</p>
+          <p>Victor's open-source project — MIT</p>
         </div>
         <div class="cs-rail-block">
           <h3>Domain</h3>
@@ -142,19 +142,19 @@
         </div>
         <div class="cs-rail-block">
           <h3>Status</h3>
-          <p>Open source · MIT-licensed · 99 tests passing</p>
+          <p>Open source · MIT-licensed; no client adoption or production-impact claim</p>
         </div>
         <div class="cs-rail-block"><h3>Stack</h3><div class="cs-rail-tags"><span>Python</span><span>LangGraph</span><span>OpenAI SDK</span><span>Anthropic SDK</span><span>Deterministic Replay</span><span>Counterfactual</span><span>CI Regression</span></div></div>
-        <div class="cs-rail-block"><h3>Links</h3><div class="cs-rail-links"><a href="https://agentreplay.vercel.app" target="_blank" rel="noopener noreferrer">Live Docs &amp; Demo ↗</a><a href="https://github.com/gadda00/agentreplay" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="/blog/articles/agentreplay-deterministic-replay.html">Research whitepaper</a></div></div>
+        <div class="cs-rail-block"><h3>Links</h3><div class="cs-rail-links"><a href="https://agentreplay.vercel.app" target="_blank" rel="noopener noreferrer">Live Docs &amp; Demo ↗</a><a href="https://github.com/gadda00/agentreplay" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="/blog/articles/agentreplay-deterministic-replay.html">Engineering note</a></div></div>
       </aside>
 
       <div class="cs-content">
-        <h2><span class="sn">01</span> The mandate: why this system exists</h2>
-        <p>AI agents fail in ways normal software does not: nondeterministic model calls, hidden context drift, bugs that vanish when you try to reproduce them. Standard observability tells you that something went wrong; it does not let you step back into the exact run and ask &#x27;what if&#x27;.</p><p>AgentReplay closes that gap: bit-exact replay with zero model calls, plus counterfactual branching for the questions observability cannot answer.</p>
+        <h2><span class="sn">01</span> The problem: reproduce an agent regression</h2>
+        <p>AgentReplay is my open-source project, not a client commission. AI agents fail in ways normal software does not: nondeterministic model calls, hidden context drift, bugs that vanish when you try to reproduce them. Standard observability tells you that something went wrong; it does not let you step back into the exact run and ask &#x27;what if&#x27;.</p><p>For a team investigating a regression after a prompt, dependency or code change, the intended workflow is to record a run, pure-replay a recorded run without making model calls, and branch one input to inspect the divergence. AgentReplay implements that workflow; this case study does not claim client adoption or measured production impact.</p>
 
         <h2><span class="sn">02</span> What I built — the system, piece by piece</h2>
         <ul class="cs-built-list">
-          <li>Call-site canonicalization — every external call recorded against a stable identity</li><li>A content-addressed blob store so recorded runs deduplicate naturally</li><li>Interceptors for the OpenAI and Anthropic SDKs and LangGraph — no forking required</li><li>A replay engine reproducing runs bit-exact with zero model calls</li><li>Counterfactual mode: branch a recorded run, change one prompt or parameter, observe the divergence</li><li>CI regression: replay saved runs on every commit and fail on behavioral drift</li>
+          <li>Call-site canonicalization — every external call recorded against a stable identity</li><li>A content-addressed blob store so recorded runs deduplicate naturally</li><li>Interceptors for the OpenAI and Anthropic SDKs and LangGraph — no forking required</li><li>A pure-replay engine that serves stored outputs without new model calls for fully intercepted interactions; hybrid branches may call live models, and unrecorded side effects are outside that guarantee</li><li>Counterfactual mode: branch a recorded run, change one prompt or parameter, observe the divergence</li><li>CI regression: replay saved runs on every commit and fail on behavioral drift</li>
         </ul>
 
         <h2><span class="sn">03</span> The replay loop</h2>
@@ -162,23 +162,23 @@
           <span class="cs-flow-chip">Record</span><span class="cs-flow-arrow" aria-hidden="true">→</span><span class="cs-flow-chip">Canonicalize</span><span class="cs-flow-arrow" aria-hidden="true">→</span><span class="cs-flow-chip">Store</span><span class="cs-flow-arrow" aria-hidden="true">→</span><span class="cs-flow-chip">Replay</span><span class="cs-flow-arrow" aria-hidden="true">→</span><span class="cs-flow-chip">Branch</span>
         </div>
 
-        <h2><span class="sn">04</span> Outcomes: what it does in the world</h2>
+        <h2><span class="sn">04</span> What the project validation demonstrates</h2>
         <div class="cs-outcomes">
-          <div class="cs-outcome"><div class="o-n">0.67%</div><div class="o-l">overhead vs 5% target</div></div><div class="cs-outcome"><div class="o-n">100%</div><div class="o-l">reproduction fidelity</div></div><div class="cs-outcome"><div class="o-n">MIT</div><div class="o-l">license, fully open</div></div>
+          <div class="cs-outcome"><div class="o-n">0.67%</div><div class="o-l">project-reported runtime overhead</div></div><div class="cs-outcome"><div class="o-n">100%</div><div class="o-l">project-reported byte-identical replay on 12 synthetic tasks</div></div><div class="cs-outcome"><div class="o-n">MIT</div><div class="o-l">open-source license</div></div>
         </div>
-        <p class="cs-outcome-note">Open source at github.com/gadda00/agentreplay — backed by a research whitepaper on the blog covering the METR time-horizon research and the observability gap.</p>
+        <p class="cs-outcome-note">These are project-reported results. The 100% figure describes only the 12 synthetic validation tasks; the 0.67% overhead figure is not accompanied here by hardware, workload, repetitions or a benchmark script. Neither establishes general or production fidelity. See the <a href="/blog/articles/agentreplay-deterministic-replay.html">engineering note</a> for method limits.</p>
 
-        <div class="cs-callout"><div class="t">Reproducibility is the missing primitive</div><p>Agent teams instrument everything and reproduce nothing. AgentReplay makes a recorded run a permanent, zero-cost artifact — the same leap tests gave to ordinary software: failure once, regression forever.</p></div>
+        <div class="cs-callout"><div class="t">Reproducibility is the missing primitive</div><p>Agent teams can pure-replay a recorded run without repeating model calls, then compare a counterfactual branch; hybrid mode may call a live model after a divergence. Stored artifacts may still incur storage and infrastructure costs; the zero-model-call claim applies to replay execution.</p></div>
 
         <div class="cs-cta">
           <h3>Want a system like this?</h3>
           <p>Book a free 30-minute scoping call. Bring your workflow or your data — you'll leave with an honest read on what's buildable, what it takes, and the smallest useful first step.</p>
           <div class="actions">
-            <a href="/book/" class="btn btn-primary" data-track="cta-book-case-agentreplay">Book the free assessment</a>
-            <a href="https://agentreplay.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Live Docs &amp; Demo ↗</a><a href="https://github.com/gadda00/agentreplay" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub ↗</a><a href="/blog/articles/agentreplay-deterministic-replay.html" class="btn btn-ghost">Research whitepaper</a>
+            <a href="/book/" class="btn btn-primary" data-track="cta-book-case-agentreplay">Book a free 30-minute scoping call</a>
+            <a href="https://agentreplay.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Live Docs &amp; Demo ↗</a><a href="https://github.com/gadda00/agentreplay" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub ↗</a><a href="/blog/articles/agentreplay-deterministic-replay.html" class="btn btn-ghost">Engineering note</a>
           </div>
           <div class="cs-next">
-            <a href="/projects/busara-ai/"><span class="flag">Previous case study</span><span class="name">← Busara AI — 50 agents, 6 stages, statistics from scratch</span></a>
+            <a href="/projects/busara-ai/"><span class="flag">Previous case study</span><span class="name">← Busara AI — six-stage analytics pipeline and statistical methods</span></a>
             <a href="/projects/"><span class="flag">All projects</span><span class="name">Back to the archive</span></a>
             <a href="/projects/fraud-detection-system/"><span class="flag">Next case study</span><span class="name">Fraud Detection System — regulated-grade scoring in Go →</span></a>
           </div>

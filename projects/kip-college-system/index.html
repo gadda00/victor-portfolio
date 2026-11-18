@@ -114,11 +114,12 @@
   </div>
 </header>
 
-<section class="cs-stats-band">
+<section class="cs-stats-band" aria-label="Implementation snapshot">
   <div class="cs-wrap cs-wrap-wide">
+    <h2 class="cs-eyebrow">Implementation snapshot</h2>
     <div class="cs-stats">
-      <div class="cs-stat"><div class="n">5</div><div class="l">surfaces — public · admissions · student · lecturer · admin</div></div><div class="cs-stat"><div class="n">22</div><div class="l">auto-provisioned DB tables</div></div><div class="cs-stat"><div class="n">24</div><div class="l">integration smoke checks</div></div><div class="cs-stat"><div class="n">AI</div><div class="l">study assistant</div></div>
-      <p class="cs-stat-note">Next.js 16 · TypeScript strict · Prisma · PostgreSQL (production) / SQLite (dev) · Tailwind 4 + shadcn/ui · Vercel.</p>
+      <div class="cs-stat"><div class="n">5</div><div class="l">surfaces — public · admissions · student · lecturer · admin</div></div><div class="cs-stat"><div class="n">22</div><div class="l">database tables in the project schema</div></div><div class="cs-stat"><div class="n">24</div><div class="l">integration smoke checks listed in the repository</div></div><div class="cs-stat"><div class="n">AI</div><div class="l">study-assistant capability</div></div>
+      <p class="cs-stat-note">Repository counts describe implementation and test artifacts (README snapshot checked 11 Nov 2026), not student adoption or academic outcomes. The public instance uses a labelled demo dataset.</p>
     </div>
   </div>
 </section>
@@ -150,13 +151,13 @@
 
       <div class="cs-content">
         <h2><span class="sn">01</span> What this system is</h2>
-        <p>Most colleges run on a website plus three disconnected tools — a Google form for admissions, a WhatsApp group for timetables, a spreadsheet for fees. KIP College got one platform instead: the public website, online admissions that issue reference numbers, a student portal covering fees, results, timetable and learning materials, a lecturer workspace with rosters and a draft→publish marks workflow, and an admin console for students, applications, courses, finance, results moderation and content management — plus an AI study assistant for the students.</p>
+        <p>The design context was college administration split across separate workflows for admissions, timetables and fees. KIP College needed a unified online system, so the platform brings together: the public website, online admissions that issue reference numbers, a student portal covering fees, results, timetable and learning materials, a lecturer workspace with rosters and a draft→publish marks workflow, and an admin console for students, applications, courses, finance, results moderation and content management — plus an AI study assistant for the students.</p>
         <p>Everything a college does day-to-day, in one strict-TypeScript codebase, with one database as the single source of truth.</p>
 
         <h2><span class="sn">02</span> What I built</h2>
         <p><strong>Admissions with reference numbers.</strong> Every application gets a trackable reference — the applicant can be told exactly where they stand, and the registry office can find them in seconds.</p>
         <p><strong>Student portal.</strong> Fees statements and payment history, semester results, the timetable, and course materials — the four things students actually log in for.</p>
-        <p><strong>Lecturer workspace.</strong> Class rosters and a marks workflow that enforces draft → publish, so half-finished grades can never leak to students.</p>
+        <p><strong>Lecturer workspace.</strong> Class rosters and a draft → publish marks workflow, keeping draft results separate from the published student view.</p>
         <p><strong>Admin console.</strong> Students, applications, courses and full unit curricula, finance, results moderation, and a CMS for the public site — with the AI study assistant alongside.</p>
 
         <h2><span class="sn">03</span> Engineering notes</h2>
@@ -165,17 +166,17 @@
         <p><strong>Tested where it hurts.</strong> Unit tests cover money math, grading and rate limiting — the three places where a college system fails embarrassingly — plus 24 integration smoke checks against the running app.</p>
 
         <h2><span class="sn">04</span> Where it stands</h2>
-        <p>The platform is live as a public demo at kip-college-system.vercel.app with the labelled demo dataset, and the full source is public on GitHub. Verification status: live URL checked 11 Nov 2026; demo-dataset figures and test counts are from the repository README.</p>
+        <p>The platform is live as a public demo at kip-college-system.vercel.app with the labelled demo dataset, and the full source is public on GitHub. Verification status: live URL checked 11 Nov 2026; demo-dataset figures and test counts are repository snapshots. No student adoption, academic-performance or client-operation metrics are published here.</p>
 
         <div class="cs-cta">
           <h3>Need a platform like this?</h3>
           <p>Book a free 30-minute scoping call. Bring your workflow or your data — you'll leave with an honest read on what's buildable, what it takes, and the smallest useful first step.</p>
           <div class="actions">
-            <a href="/book/" class="btn btn-primary" data-track="cta-book-case-kip-college-system">Book the free assessment</a>
+            <a href="/book/" class="btn btn-primary" data-track="cta-book-case-kip-college-system">Book a free 30-minute scoping call</a>
             <a href="https://kip-college-system.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Live Demo ↗</a><a href="https://github.com/gadda00/kip-college-system" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub ↗</a>
           </div>
           <div class="cs-next">
-            <a href="/projects/tapi-learn/"><span class="flag">Previous case study</span><span class="name">← Tapi Learn — 11,000+ learners across 38 countries</span></a>
+            <a href="/projects/tapi-learn/"><span class="flag">Previous case study</span><span class="name">← Tapi Learn — multilingual AI learning layer</span></a>
             <a href="/projects/"><span class="flag">All projects</span><span class="name">Back to the archive</span></a>
             <a href="/projects/kingston-branding/"><span class="flag">Next case study</span><span class="name">Kingston Printing &amp; Branding — print-shop e-commerce, M-Pesa checkout →</span></a>
           </div>

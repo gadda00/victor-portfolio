@@ -93,7 +93,7 @@
 
     // Budget scoring
     if (state.budget === 'under-3k') { scores.audit += 40; scores.starter += 10; reasons.audit.push('The $2,500 Needs Assessment fits a tight budget — and half of it is credited toward a later build.'); }
-    if (state.budget === '3k-10k') { scores.starter += 35; scores.growth += 10; reasons.starter.push('The Starter Build ($12,000, or 3 instalments of $4,200) tops this range — a real first AI tool.'); }
+    if (state.budget === '3k-10k') { scores.starter += 35; scores.growth += 10; reasons.starter.push('The Starter Build is $12,000 total, payable upfront or in 3 equal instalments of $4,000 — a real first AI tool.'); }
     if (state.budget === '10k-30k') { scores.growth += 35; scores.starter += 10; reasons.growth.push('Your budget range aligns with Big Projects (from $35,000).'); }
     if (state.budget === '30k-plus') { scores.growth += 45; reasons.growth.push('Your budget supports a Big Project engagement.'); }
     if (state.budget === 'equity') { scores.audit += 15; scores.starter += 20; reasons.starter.push('Equity-for-services is available for the Starter and Assessment tiers.'); }

@@ -3,20 +3,20 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Fraud Detection System Case Study — Real-Time Scoring in Go, 84% Recall | Victor Ndunda</title>
-<meta name="description" content="How I built an enterprise-grade fraud scoring engine in Go — 7 detectors fused by a weighted ensemble, logistic calibration, rules engine, case management, RBAC, Prometheus, OpenTelemetry. 84% recall, ~33µs per score." />
+<title>Fraud Detection System Case Study — Open-Source Scoring in Go | Victor Ndunda</title>
+<meta name="description" content="Open-source Go fraud-scoring project with explainable detectors, case management and observability. Evaluation-set results are qualified; no production deployment or compliance certification is claimed." />
 <meta name="author" content="Victor Ndunda" />
 <link rel="canonical" href="https://victorndunda.com/projects/fraud-detection-system/" />
 <meta property="og:type" content="article" />
-<meta property="og:title" content="Fraud Detection System Case Study — Real-Time Scoring in Go, 84% Recall" />
-<meta property="og:description" content="How I built an enterprise-grade fraud scoring engine in Go — 7 detectors fused by a weighted ensemble, logistic calibration, rules engine, case management, RBAC, Prometheus, OpenTelemetry. 84% recall, ~33µs per score." />
+<meta property="og:title" content="Fraud Detection System Case Study — Open-Source Scoring in Go" />
+<meta property="og:description" content="Open-source Go fraud-scoring project with explainable detectors, case management and observability. No production deployment or compliance certification is claimed." />
 <meta property="og:url" content="https://victorndunda.com/projects/fraud-detection-system/" />
 <meta property="og:site_name" content="Victor Ndunda" />
 <meta property="og:locale" content="en_US" />
 <meta property="og:image" content="https://victorndunda.com/og-image.png" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Fraud Detection System Case Study — Real-Time Scoring in Go, 84% Recall" />
-<meta name="twitter:description" content="How I built an enterprise-grade fraud scoring engine in Go — 7 detectors fused by a weighted ensemble, logistic calibration, rules engine, case management, RBAC, Prometheus, OpenTelemetry. 84% recall, ~33µs per score." />
+<meta name="twitter:title" content="Fraud Detection System Case Study — Open-Source Scoring in Go" />
+<meta name="twitter:description" content="Open-source Go fraud-scoring project with explainable detectors, case management and observability. No production deployment or compliance certification is claimed." />
 <meta name="twitter:image" content="https://victorndunda.com/og-image.png" />
 <meta name="theme-color" content="#0a0e1a" />
 <meta name="color-scheme" content="dark light" />
@@ -34,8 +34,8 @@
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Fraud Detection System Case Study — Real-Time Scoring in Go, 84% Recall",
-  "description": "How I built an enterprise-grade fraud scoring engine in Go — 7 detectors fused by a weighted ensemble, logistic calibration, rules engine, case management, RBAC, Prometheus, OpenTelemetry. 84% recall, ~33µs per score.",
+  "headline": "Fraud Detection System Case Study — Open-Source Scoring in Go",
+  "description": "Open-source Go fraud-scoring project with explainable detectors, case management and observability. Evaluation metrics are on a labelled dataset; production deployment and compliance certification are not claimed.",
   "author": { "@type": "Person", "name": "Victor Ndunda", "url": "https://victorndunda.com" },
   "publisher": { "@type": "Person", "name": "Victor Ndunda", "url": "https://victorndunda.com" },
   "mainEntityOfPage": "https://victorndunda.com/projects/fraud-detection-system/",
@@ -103,8 +103,8 @@
   <div class="cs-wrap cs-wrap-wide">
     <p class="cs-crumbs"><a href="/">Home</a><span class="sep">/</span><a href="/projects/">Case Studies</a><span class="sep">/</span>Fraud Detection System</p>
     <span class="cs-eyebrow"><span class="pulse-dot"></span> Open source · Fintech · Real-Time Risk · 2026</span>
-    <h1>Regulated-grade fraud scoring in Go, <span class="grad-text">in real time.</span></h1>
-    <p class="cs-lede">Fraud scoring in regulated markets is not a modeling problem alone — it is a systems problem. The score matters less than the audit trail behind it, the case workflow around it, and the observability watching all of it. This is the full production surface, not a notebook.</p>
+    <h1>Explainable fraud scoring in Go, <span class="grad-text">built for auditability.</span></h1>
+    <p class="cs-lede">This open-source scoring-system project is designed around explainable signals, an audit trail, a case workflow and observability. It demonstrates an implementation pattern; it is not represented as deployed at a financial institution, production-proven or certified for regulatory compliance.</p>
     <div class="cs-meta-row">
       <span class="cs-meta-chip"><strong>Role:</strong> Creator &amp; Lead Engineer</span>
       <span class="cs-meta-chip"><strong>Status:</strong> Open source · v2.0 · Kubernetes-ready</span>
@@ -118,7 +118,7 @@
   <div class="cs-wrap cs-wrap-wide">
     <div class="cs-stats">
       <div class="cs-stat"><div class="n">84%</div><div class="l">recall</div></div><div class="cs-stat"><div class="n">1.37%</div><div class="l">false-positive rate</div></div><div class="cs-stat"><div class="n">~33µs</div><div class="l">per scoring decision</div></div><div class="cs-stat"><div class="n">7</div><div class="l">independent detectors</div></div>
-      <p class="cs-stat-note">Validated on 1,000 labelled transactions; methodology published with the code. Designed with controls relevant to PCI-DSS, PSD2 and GDPR Article 22 — formal compliance is deployment-specific.</p>
+      <p class="cs-stat-note">Figures are reported on a 1,000-labelled-transaction evaluation set, not production traffic. See the <a href="https://github.com/gadda00/fraud-detection-system/blob/main/README.md" target="_blank" rel="noopener noreferrer">project methodology</a>; dataset composition, class prevalence, threshold, validation protocol and uncertainty are not summarized here. The ~33µs benchmark environment and workload are also unspecified on this page. Formal PCI-DSS, PSD2 and GDPR compliance is deployment-specific and is not claimed here.</p>
     </div>
   </div>
 </section>
@@ -129,7 +129,7 @@
 
       <aside class="cs-meta-rail" aria-label="Project facts">
         <div class="cs-rail-block">
-          <h3>Client</h3>
+          <h3>Project origin</h3>
           <p>Open source — built on a data-science foundation from Kenyan financial services</p>
         </div>
         <div class="cs-rail-block">
@@ -149,12 +149,12 @@
       </aside>
 
       <div class="cs-content">
-        <h2><span class="sn">01</span> The mandate: why this system exists</h2>
-        <p>Fraud scoring in regulated markets is not a modeling problem alone — it is a systems problem. The score matters less than the audit trail behind it, the case workflow around it, and the observability watching all of it.</p><p>The design target: a scoring path under 100ms end-to-end, every score explainable on its own, and an event history an auditor can walk.</p>
+        <h2><span class="sn">01</span> Project context and design targets</h2>
+        <p>Fraud scoring is a modeling and systems problem: a risk signal needs an interpretable reason, an investigation path and a traceable event history. This self-initiated open-source project demonstrates those components in a reproducible codebase rather than documenting a named client deployment.</p><p>The design target is a scoring path under 100ms end-to-end, with explanations for each score and an inspectable event history. That target is not a measured end-to-end production result.</p>
 
         <h2><span class="sn">02</span> What I built — the system, piece by piece</h2>
         <ul class="cs-built-list">
-          <li>7 independent fraud detectors — Z-Score, IQR, Velocity, Geo-Distance, Device Fingerprint, Merchant Risk, Behavioral Anomaly — each explainable on its own</li><li>A weighted ensemble with logistic calibration producing calibrated risk probabilities</li><li>A rules engine for hard business constraints that must never wait on a model</li><li>Case management with full investigation workflow and immutable event history</li><li>RBAC with JWT, Prometheus metrics, OpenTelemetry tracing and Slack alerting</li><li>Multi-stage distroless Docker image (~15 MB), Kubernetes deployment with HPA and CI — deployable, not just runnable</li>
+          <li>7 independent fraud detectors — Z-Score, IQR, Velocity, Geo-Distance, Device Fingerprint, Merchant Risk, Behavioral Anomaly — each explainable on its own</li><li>A weighted ensemble with logistic calibration producing calibrated risk probabilities</li><li>A rules engine for hard business constraints that must never wait on a model</li><li>Case management with full investigation workflow and immutable event history</li><li>RBAC with JWT, Prometheus metrics, OpenTelemetry tracing and Slack alerting</li><li>Multi-stage distroless Docker image (~15 MB), Kubernetes configuration with HPA and CI; included deployment files do not establish a live production deployment</li>
         </ul>
 
         <h2><span class="sn">03</span> The scoring path</h2>
@@ -162,19 +162,19 @@
           <span class="cs-flow-chip">Ingest</span><span class="cs-flow-arrow" aria-hidden="true">→</span><span class="cs-flow-chip">Rules</span><span class="cs-flow-arrow" aria-hidden="true">→</span><span class="cs-flow-chip">Detectors</span><span class="cs-flow-arrow" aria-hidden="true">→</span><span class="cs-flow-chip">Ensemble</span><span class="cs-flow-arrow" aria-hidden="true">→</span><span class="cs-flow-chip">Calibrate</span><span class="cs-flow-arrow" aria-hidden="true">→</span><span class="cs-flow-chip">Case</span>
         </div>
 
-        <h2><span class="sn">04</span> Outcomes: what it does in the world</h2>
+        <h2><span class="sn">04</span> Capabilities demonstrated in the project</h2>
         <div class="cs-outcomes">
-          <div class="cs-outcome"><div class="o-n">7→1</div><div class="o-l">detectors fused to one calibrated score</div></div><div class="cs-outcome"><div class="o-n">92%</div><div class="o-l">of the codebase in Go</div></div><div class="cs-outcome"><div class="o-n">K8s</div><div class="o-l">deployment-ready with HPA</div></div>
+          <div class="cs-outcome"><div class="o-n">7→1</div><div class="o-l">detectors fused to one calibrated score</div></div><div class="cs-outcome"><div class="o-n">Go</div><div class="o-l">primary service implementation</div></div><div class="cs-outcome"><div class="o-n">K8s</div><div class="o-l">deployment configuration included</div></div>
         </div>
         <p class="cs-outcome-note">Open source at github.com/gadda00/fraud-detection-system — architecture documented in the README.</p>
 
-        <div class="cs-callout"><div class="t">Explainability is an architecture, not a feature</div><p>In regulated finance, a score nobody can defend is a score nobody deploys. Seven single-purpose detectors fused by a calibrated ensemble means every flag can name its reasons — the property that makes PSD2 and GDPR Article 22 conversations possible at all.</p></div>
+        <div class="cs-callout"><div class="t">Explainability is an architecture, not a compliance certificate</div><p>Seven single-purpose detectors feed a calibrated ensemble, with reason codes intended to make score review possible. That architecture can support compliance discussions, but it does not establish PSD2 or GDPR Article 22 compliance; each real deployment requires its own legal, operational and technical assessment.</p></div>
 
         <div class="cs-cta">
           <h3>Want a system like this?</h3>
           <p>Book a free 30-minute scoping call. Bring your workflow or your data — you'll leave with an honest read on what's buildable, what it takes, and the smallest useful first step.</p>
           <div class="actions">
-            <a href="/book/" class="btn btn-primary" data-track="cta-book-case-fraud-detection-system">Book the free assessment</a>
+            <a href="/book/" class="btn btn-primary" data-track="cta-book-case-fraud-detection-system">Book a free 30-minute scoping call</a>
             <a href="https://fraud-detection-vn.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Live Demo ↗</a><a href="https://github.com/gadda00/fraud-detection-system" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub ↗</a><a href="https://github.com/gadda00/fraud-detection-system/blob/main/README.md" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Architecture</a>
           </div>
           <div class="cs-next">

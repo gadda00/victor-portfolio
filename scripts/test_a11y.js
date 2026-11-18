@@ -15,7 +15,7 @@ const { startServer } = require('./lib/static_server');
 
 const AXE_SOURCE = path.join(__dirname, '..', 'node_modules', 'axe-core', 'axe.min.js');
 
-const PAGES = ['/', '/projects/', '/blog/', '/services/', '/book/', '/privacy-policy.html', '/trust-boundaries.html'];
+const PAGES = ['/', '/projects/', '/blog/', '/services/', '/book/', '/resume/', '/privacy-policy.html', '/trust-boundaries.html'];
 const VIEWPORTS = [
   { name: 'desktop', width: 1280, height: 800 },
   { name: 'mobile', width: 390, height: 844 }

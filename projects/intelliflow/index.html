@@ -3,20 +3,20 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>IntelliFlow Case Study — 33 Self-Evolving Agents on One Backbone | Victor Ndunda</title>
-<meta name="description" content="IntelliFlow — a research platform for self-improving agent architectures: 33 agents that evolve their own prompts on a Turborepo + Next.js 15 backbone in TypeScript. The foundation of Busara AI." />
+<title>IntelliFlow Case Study — Open-Source Multi-Agent Research Platform | Victor Ndunda</title>
+<meta name="description" content="IntelliFlow is an open-source multi-agent research platform with a seven-stage workflow and trajectory-feedback prompt updates. The case describes it as a foundation for Busara AI; measured task-performance gains and component-transfer details are not reported here." />
 <meta name="author" content="Victor Ndunda" />
 <link rel="canonical" href="https://victorndunda.com/projects/intelliflow/" />
 <meta property="og:type" content="article" />
-<meta property="og:title" content="IntelliFlow Case Study — 33 Self-Evolving Agents on One Backbone" />
-<meta property="og:description" content="IntelliFlow — a research platform for self-improving agent architectures: 33 agents that evolve their own prompts on a Turborepo + Next.js 15 backbone in TypeScript. The foundation of Busara AI." />
+<meta property="og:title" content="IntelliFlow Case Study — Open-Source Multi-Agent Research Platform" />
+<meta property="og:description" content="IntelliFlow is an open-source multi-agent research platform with a seven-stage workflow and trajectory-feedback prompt updates. The case describes it as a foundation for Busara AI; measured task-performance gains and component-transfer details are not reported here." />
 <meta property="og:url" content="https://victorndunda.com/projects/intelliflow/" />
 <meta property="og:site_name" content="Victor Ndunda" />
 <meta property="og:locale" content="en_US" />
 <meta property="og:image" content="https://victorndunda.com/og-image.png" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="IntelliFlow Case Study — 33 Self-Evolving Agents on One Backbone" />
-<meta name="twitter:description" content="IntelliFlow — a research platform for self-improving agent architectures: 33 agents that evolve their own prompts on a Turborepo + Next.js 15 backbone in TypeScript. The foundation of Busara AI." />
+<meta name="twitter:title" content="IntelliFlow Case Study — Open-Source Multi-Agent Research Platform" />
+<meta name="twitter:description" content="IntelliFlow is an open-source multi-agent research platform with a seven-stage workflow and trajectory-feedback prompt updates. The case describes it as a foundation for Busara AI; measured task-performance gains and component-transfer details are not reported here." />
 <meta name="twitter:image" content="https://victorndunda.com/og-image.png" />
 <meta name="theme-color" content="#0a0e1a" />
 <meta name="color-scheme" content="dark light" />
@@ -34,8 +34,8 @@
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "IntelliFlow Case Study — 33 Self-Evolving Agents on One Backbone",
-  "description": "IntelliFlow — a research platform for self-improving agent architectures: 33 agents that evolve their own prompts on a Turborepo + Next.js 15 backbone in TypeScript. The foundation of Busara AI.",
+  "headline": "IntelliFlow Case Study — Open-Source Multi-Agent Research Platform",
+  "description": "IntelliFlow is an open-source multi-agent research platform with a seven-stage workflow and trajectory-feedback prompt updates. The case describes it as a foundation for Busara AI; measured task-performance gains and component-transfer details are not reported here.",
   "author": { "@type": "Person", "name": "Victor Ndunda", "url": "https://victorndunda.com" },
   "publisher": { "@type": "Person", "name": "Victor Ndunda", "url": "https://victorndunda.com" },
   "mainEntityOfPage": "https://victorndunda.com/projects/intelliflow/",
@@ -102,9 +102,9 @@
 <header class="cs-hero">
   <div class="cs-wrap cs-wrap-wide">
     <p class="cs-crumbs"><a href="/">Home</a><span class="sep">/</span><a href="/projects/">Case Studies</a><span class="sep">/</span>IntelliFlow</p>
-    <span class="cs-eyebrow"><span class="pulse-dot"></span> Open source · Multi-Agent Research · 2026</span>
-    <h1>33 self-evolving agents <span class="grad-text">on one backbone.</span></h1>
-    <p class="cs-lede">A research platform for self-improving agent architectures: 33 agents that evolve their own prompts, orchestrated on a Turborepo + Next.js 15 backbone in TypeScript — built to test how far agents can go when they own their own improvement loop.</p>
+    <span class="cs-eyebrow"><span class="pulse-dot"></span> Open source · Multi-Agent Research</span>
+    <h1>A multi-agent research platform <span class="grad-text">for workflow experiments.</span></h1>
+    <p class="cs-lede">An open-source research platform with a seven-stage workflow and a trajectory-feedback mechanism for updating agent prompts, inspired by the AReaL paper. This page describes the implemented architecture; it does not report measured performance gains from those updates.</p>
     <div class="cs-meta-row">
       <span class="cs-meta-chip"><strong>Role:</strong> Creator &amp; Lead Engineer</span>
       <span class="cs-meta-chip"><strong>Status:</strong> Open source — research foundation of Busara AI</span>
@@ -117,8 +117,8 @@
 <section class="cs-stats-band">
   <div class="cs-wrap cs-wrap-wide">
     <div class="cs-stats">
-      <div class="cs-stat"><div class="n">33</div><div class="l">agents</div></div><div class="cs-stat"><div class="n">7</div><div class="l">pipeline stages</div></div><div class="cs-stat"><div class="n">18</div><div class="l">tests passing</div></div>
-      <p class="cs-stat-note">Trajectory-based learning inspired by the AReaL paper.</p>
+      <div class="cs-stat"><div class="n">33</div><div class="l">agent components described in the project</div></div><div class="cs-stat"><div class="n">7</div><div class="l">pipeline stages</div></div><div class="cs-stat"><div class="n">Open source</div><div class="l">research codebase; inspect current CI in repository</div></div>
+      <p class="cs-stat-note">The repository describes trajectory-feedback prompt updates inspired by the AReaL paper. The test-count snapshot and any measured effect on task performance are not presented as validated results here.</p>
     </div>
   </div>
 </section>
@@ -150,7 +150,7 @@
 
       <div class="cs-content">
         <h2><span class="sn">01</span> What this system is</h2>
-        <p>IntelliFlow runs a 7-stage pipeline — Ingest → Engineer → Detect → Forecast → Infer → Cluster → Report — where 33 specialized agents don&#x27;t just execute tasks but improve their own prompts from trajectory feedback, a learning approach inspired by the AReaL paper.</p><p>It became the foundation of Busara AI: the orchestration backbone, agent contracts and evaluation harness all carried over into the production platform. Shipping the research system first is why the product&#x27;s multi-agent layer could be built with confidence.</p>
+        <p>IntelliFlow runs a seven-stage pipeline — Ingest → Engineer → Detect → Forecast → Infer → Cluster → Report. The repository describes 33 agent components and trajectory-feedback prompt updates inspired by the AReaL paper; this page does not show that the updates improve task performance.</p><p>The project is described as a research foundation for Busara AI. This page does not itemize which components transferred or attribute product-level performance to IntelliFlow.</p>
 
         
 
@@ -158,7 +158,7 @@
           <h3>Want a system like this?</h3>
           <p>Book a free 30-minute scoping call. Bring your workflow or your data — you'll leave with an honest read on what's buildable, what it takes, and the smallest useful first step.</p>
           <div class="actions">
-            <a href="/book/" class="btn btn-primary" data-track="cta-book-case-intelliflow">Book the free assessment</a>
+            <a href="/book/" class="btn btn-primary" data-track="cta-book-case-intelliflow">Book a free 30-minute scoping call</a>
             <a href="https://intelliflow.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Live Demo ↗</a><a href="https://github.com/gadda00/IntelliFlow" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub ↗</a>
           </div>
           <div class="cs-next">

@@ -4,22 +4,22 @@
 <meta charset="UTF-8" />
 <meta name="format-detection" content="telephone=no" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Real Math, Not Vibes: The Statistical Engines Behind Honest Forecasting — Victor Ndunda</title>
-<meta name="description" content="Holt-Winters triple exponential smoothing, OLS regression via normal equation, K-Means++ with silhouette scoring — all from scratch in TypeScript." />
+<title>Statistical Methods in Busara AI: Forecasting, Regression & Clustering — Victor Ndunda</title>
+<meta name="description" content="An overview of statistical methods discussed for Busara AI: Holt-Winters forecasting, OLS regression, K-Means, anomaly detection and a simplified Granger test. No benchmark results are presented." />
 <link rel="canonical" href="https://victorndunda.com/blog/articles/real-math-not-vibes.html" />
 <meta name="author" content="Victor Ndunda" />
 <meta name="keywords" content="TypeScript, statistics, Holt-Winters, OLS, K-Means" />
 <meta name="theme-color" content="#0a0e1a" />
 <meta name="color-scheme" content="dark light" />
 <meta property="og:type" content="article" />
-<meta property="og:title" content="Real Math, Not Vibes: The Statistical Engines Behind Honest Forecasting" />
-<meta property="og:description" content="Implementing real statistical algorithms in TypeScript: Holt-Winters triple exponential smoothing, OLS regression via normal equation, K-Means++ with silhouette scoring. No vibes, just math." />
+<meta property="og:title" content="Statistical Methods in Busara AI: Forecasting, Regression & Clustering" />
+<meta property="og:description" content="An overview of statistical methods discussed for Busara AI: Holt-Winters forecasting, OLS regression, K-Means, anomaly detection and a simplified Granger test. No benchmark results are presented." />
 <meta property="og:url" content="https://victorndunda.com/blog/articles/real-math-not-vibes.html" />
 <meta property="og:image" content="https://victorndunda.com/og-image.png" />
 <meta property="og:site_name" content="Victor Ndunda" />
 <meta property="og:locale" content="en_US" />
 <meta property="article:published_time" content="2026-06-20" />
-<meta property="article:modified_time" content="2026-10-02" />
+<meta property="article:modified_time" content="2026-11-16" />
 <meta property="article:author" content="Victor Ndunda" />
 <meta property="article:tag" content="TypeScript" />
 <meta property="article:tag" content="statistics" />
@@ -27,8 +27,8 @@
 <meta property="article:tag" content="OLS" />
 <meta property="article:tag" content="K-Means" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Real Math, Not Vibes: The Statistical Engines Behind Honest Forecasting" />
-<meta name="twitter:description" content="Implementing real statistical algorithms in TypeScript: Holt-Winters triple exponential smoothing, OLS regression via normal equation, K-Means++ with silhouette scoring. No vibes, just math." />
+<meta name="twitter:title" content="Statistical Methods in Busara AI: Forecasting, Regression & Clustering" />
+<meta name="twitter:description" content="An overview of statistical methods discussed for Busara AI: Holt-Winters forecasting, OLS regression, K-Means, anomaly detection and a simplified Granger test. No benchmark results are presented." />
 <meta name="twitter:image" content="https://victorndunda.com/og-image.png" />
 <meta name="twitter:creator" content="@victor_ndunda" />
 
@@ -44,12 +44,12 @@
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Real Math, Not Vibes: The Statistical Engines Behind Honest Forecasting",
-  "description": "Implementing real statistical algorithms in TypeScript: Holt-Winters triple exponential smoothing, OLS regression via normal equation, K-Means++ with silhouette scoring. No vibes, just math.",
+  "headline": "Statistical Methods in Busara AI: Forecasting, Regression & Clustering",
+  "description": "An overview of statistical methods discussed for Busara AI: Holt-Winters forecasting, OLS regression, K-Means, anomaly detection and a simplified Granger test. No benchmark results are presented.",
   "image": "https://victorndunda.com/og-image.png",
   "url": "https://victorndunda.com/blog/articles/real-math-not-vibes.html",
   "datePublished": "2026-06-20",
-  "dateModified": "2026-10-02",
+  "dateModified": "2026-11-16",
   "author": {
     "@type": "Person",
     "name": "Victor Ndunda",
@@ -74,7 +74,7 @@
   },
   "keywords": "TypeScript, statistics, Holt-Winters, OLS, K-Means",
   "articleSection": "Engineering",
-  "wordCount": 515,
+  "wordCount": 499,
   "timeRequired": "PT3M"
 }
 </script>
@@ -85,7 +85,7 @@
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://victorndunda.com/" },
     { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://victorndunda.com/blog/" },
-    { "@type": "ListItem", "position": 3, "name": "Real Math, Not Vibes: The Statistical Engines Behind Honest Forecasting", "item": "https://victorndunda.com/blog/articles/real-math-not-vibes.html" }
+    { "@type": "ListItem", "position": 3, "name": "Statistical Methods in Busara AI: Forecasting, Regression & Clustering", "item": "https://victorndunda.com/blog/articles/real-math-not-vibes.html" }
   ]
 }
 </script>
@@ -141,36 +141,36 @@
 <main id="main">
 <article class="article">
   <span class="article-tag" style="background:rgba(245,158,11,0.1);color:#f59e0b">Engineering</span>
-  <h1>Real Math, Not Vibes: The Statistical Engines Behind Honest Forecasting</h1>
-  <div class="article-meta">By Victor Ndunda · June 20, 2026 · 3 min read · <span style="color:var(--accent)">updated Oct 2, 2026</span></div>
+  <h1>Statistical Methods in Busara AI: Forecasting, Regression & Clustering</h1>
+  <div class="article-meta">By Victor Ndunda · June 20, 2026 · 3 min read · <span style="color:var(--accent)">updated Nov 16, 2026</span></div>
   <div class="article-body">
 
-    <p>"Real math, not vibes" is the philosophy behind every algorithm in Busara AI. This article walks through the core statistical engines behind the platform's 50-agent pipeline — what each one does, why it matters, and how the pieces fit together in production. The implementations live in the Busara AI codebase; the article stays at the level a technical buyer or engineer can verify.</p>
+    <p>Busara AI is my data-intelligence product, organized around a six-stage DAG. This article explains selected statistical methods discussed in the project's design. It is an educational overview, not a complete architecture inventory or an independently verified deployment report. The case study identifies three built-in statistical methods; this article also explains additional analysis techniques, but does not claim every method below is shipped as a built-in feature.</p>
 
     <h2>Holt-Winters Triple Exponential Smoothing</h2>
-    <p>Time series forecasting is one of the most valuable capabilities for any data analysis platform. I implemented Holt-Winters triple exponential smoothing, which captures three components: level (the current average), trend (the direction of change), and seasonality (repeating patterns).</p>
-    <p>The algorithm iterates through the data, updating level, trend, and seasonal components using three smoothing parameters: alpha (level), beta (trend), and gamma (seasonality). For agricultural applications, seasonality is critical — rainfall in Kenya follows bimodal patterns that the algorithm must capture.</p>
-    <p>The implementation also computes <strong>RMSE</strong> (Root Mean Square Error) and <strong>MAPE</strong> (Mean Absolute Percentage Error) as accuracy metrics, and generates 95% confidence intervals as <code>1.96 × sigma × sqrt(h)</code> where h is the forecast horizon.</p>
+    <p>The forecasting method described here is Holt-Winters triple exponential smoothing, which represents level (the current average), trend (the direction of change), and seasonality (repeating patterns). These are method descriptions; this article does not link public source code or identify a released product version that would verify deployment.</p>
+    <p>The method updates level, trend, and seasonal components using smoothing parameters alpha, beta, and gamma. Kenya's bimodal rainfall is a motivation for modeling seasonality, not evidence that a specific model captures it accurately on local data.</p>
+    <p>The described workflow calculates <strong>RMSE</strong> (Root Mean Square Error) and <strong>MAPE</strong> (Mean Absolute Percentage Error). No test dataset, baseline, or results are reported here. The article also describes horizon-based intervals using <code>1.96 × sigma × sqrt(h)</code>; that formula alone does not establish 95% coverage, and the residual assumptions and calibration are not documented.</p>
 
     <h2>OLS Regression via Normal Equation</h2>
-    <p>For linear regression, I implemented Ordinary Least Squares via the normal equation: <code>β = (XᵀX)⁻¹Xᵀy</code>. This requires matrix inversion, which I implemented using <strong>Gauss-Jordan elimination with partial pivoting</strong>. The algorithm transforms the augmented matrix [A|I] into [I|A⁻¹] through row operations, with partial pivoting to improve numerical stability.</p>
+    <p>The article describes an Ordinary Least Squares approach using the normal equation <code>β = (XᵀX)⁻¹Xᵀy</code> and Gauss-Jordan elimination with <strong>partial pivoting</strong> for matrix inversion. No public source link or evaluation results are provided here; the method description is not a claim of measured predictive performance.</p>
 
     <h2>K-Means++ with Silhouette Scoring</h2>
-    <p>The K-Means implementation uses <strong>K-Means++ initialization</strong>, which spreads the initial centroids more evenly than random initialization. After clustering, I compute the <strong>silhouette score</strong> to evaluate cluster quality. The silhouette score measures how similar each point is to its own cluster compared to other clusters, ranging from -1 to 1.</p>
-    <p>To find the optimal k, I run K-Means with k=2,3,4,5 and use the <strong>elbow method</strong> — selecting the k with the largest marginal inertia drop. This gives a data-driven recommendation for the number of clusters.</p>
+    <p>The clustering workflow described here uses <strong>K-Means++ initialization</strong> and the <strong>silhouette score</strong>, which compares a point's similarity to its own cluster with its similarity to other clusters (range: -1 to 1). No dataset, cluster-quality results, or comparison with alternative methods is reported.</p>
+    <p>The article describes comparing k=2, 3, 4, and 5 with an elbow-style review. Choosing the largest marginal inertia drop is a heuristic, not proof of an optimal cluster count; no selected-k results are presented.</p>
 
     <h2>Anomaly Detection Ensemble</h2>
-    <p>The anomaly detection module runs three algorithms in ensemble: <strong>Z-Score</strong> (flags points >3σ from mean), <strong>IQR</strong> (flags points outside Q1-1.5×IQR or Q3+1.5×IQR), and <strong>EWMA</strong> (Exponentially Weighted Moving Average detects deviations from recent trend). Each detected anomaly gets an ensemble score (sum of method hits) and is classified as critical (score ≥3), warning (≥2), or info.</p>
+    <p>The described anomaly-detection design combines <strong>Z-score</strong>, <strong>IQR</strong>, and <strong>EWMA</strong> flags. The thresholds and severity labels are heuristic design choices; no precision, recall, false-alarm rate, labeled test set, or production performance is reported here.</p>
 
     <h2>Granger Causality</h2>
-    <p>For causal inference, I implemented a simplified Granger causality test: regress Δy_t on y_{t-1} (restricted model) and on y_{t-1} + x_{t-1} (unrestricted model), then compute an F-statistic. If the F-statistic exceeds the critical value at p=0.05, we conclude that x Granger-causes y — meaning past values of x help predict y beyond what y's own past values provide.</p>
+    <p>The article describes a simplified Granger test that asks whether lagged x improves prediction of y beyond y's own past. Granger predictive precedence is not proof of intervention-level causality. Lag selection, stationarity treatment, model assumptions, and test results are not reported here.</p>
 
     <h2>Why TypeScript?</h2>
-    <p>You might wonder why I implemented all these algorithms in TypeScript rather than Python, which has NumPy, pandas, and scikit-learn. The answer is twofold: (1) TypeScript provides type safety that catches bugs at compile time, and (2) the same code runs on both the server (Node.js) and the browser (for client-side computation). For a production platform like Busara AI, type safety and code sharing are worth the extra implementation effort.</p>
+    <p>TypeScript can provide static type checking and allow shared code across Node.js and browser environments when configured for both. This is a language-choice rationale, not evidence of deployment status, performance, or operational maturity for Busara AI.</p>
 
     <div style="margin:3rem 0 0;padding:1.75rem;border:1px solid var(--border);border-radius:14px;background:var(--bg-elev,var(--bg-card));text-align:center">
   <p style="color:var(--text);font-weight:600;margin:0 0 0.5rem;font-size:1.02rem">Working on something similar?</p>
-  <p style="color:var(--text-muted);margin:0 0 1.25rem;font-size:0.95rem">Forecasting that has to survive contact with reality? That's this — and it's a sprint, not a research project.</p>
+  <p style="color:var(--text-muted);margin:0 0 1.25rem;font-size:0.95rem">Building a forecast responsibly starts with a clear dataset, baseline, evaluation protocol, and uncertainty review. A free scoping call can help determine what evidence a project needs.</p>
   <div style="display:flex;gap:0.75rem;justify-content:center;flex-wrap:wrap">
     <a href="/services/#paths" class="btn btn-primary btn-sm" style="text-decoration:none">Production AI Sprint →</a>
     <a href="/book/" class="btn btn-ghost btn-sm" style="text-decoration:none">Book a free 30-minute scoping call</a>

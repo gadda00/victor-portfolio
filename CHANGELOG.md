@@ -7,6 +7,33 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Cycle 21: EVIDENCE-LED PORTFOLIO OVERHAUL (2026-11-18)
+
+**Scope:** end-to-end review of the homepage, all 16 project pages and archive,
+services and pricing, booking assistant, résumé, blog articles, search/social metadata,
+structured data, mobile layouts, accessibility, print exports, and cache/versioning.
+
+**Changes:**
+- Replaced the homepage's synthetic cross-project pipeline animation with a static,
+  accessible evidence board that names each project's status and source.
+- Qualified client-reported platform metrics, offline/synthetic evaluations, prototypes,
+  public trials, open-source work, and unreported outcomes across project pages, cards,
+  assistant responses, résumé, articles, and metadata. Removed stale counts and
+  unsupported compliance, geographic-reach, and production-status phrasing.
+- Aligned the Starter Build plan to the owner-confirmed three equal $4,000 payments
+  ($12,000 total / KES 320,000 each / KES 960,000 total); clarified that USD and KES
+  schedules are independent and that editable calculator rates are not live FX quotes.
+- Added a purpose-designed two-page application résumé and retained the seven-page
+  full CV as a separate download; refreshed two shareable essay PDFs, print contrast,
+  pagination, article dates, and reading metadata.
+- Advanced the service-worker cache to vnd-v36.0.0 and updated the homepage release
+  stamp. Added regression checks for evidence attribution and pricing/currency rules.
+**Verification:** `npm test` passed (12 site validation checks; all 40 first-party
+JavaScript files parse; inventory, 68-URL service-worker precache, 16-card smoke,
+XSS fixtures, and trust-boundary tests all pass). `node scripts/test_a11y.js` passed on
+8 desktop and 8 mobile routes, including the résumé page, with zero serious/critical
+violations. `git diff --check` is clean.
+
 ### Cycle 20: OWNER SUITE RESTORED + homepage de-duplicated + sitewide freshness (2026-11-11)
 
 **The brief:** the owner reported his dashboard/admin side missing, homepage wording and

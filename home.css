@@ -2057,3 +2057,87 @@ html.light nav#nav { background: rgba(245,240,228,.9); }
 .more-link{color:var(--accent);font-size:0.8rem;font-weight:600;white-space:nowrap}
 @media (max-width:680px){.more-desc{display:none}.more-row{justify-content:space-between}}
 @media (prefers-reduced-motion:reduce){.more-row{transition:none}.more-row:hover{transform:none}}
+
+
+/* Cycle 21: evidence board — separate work stays separate, with status in view. */
+.proof-board {
+  display: flex;
+  flex-direction: column;
+  gap: .8rem;
+  padding: clamp(1rem, 2vw, 1.35rem);
+}
+.proof-board .pl-head { margin-bottom: .1rem; }
+.proof-board-title {
+  margin: 0;
+  color: var(--v6-text-hi);
+  font-family: var(--v6-font-display);
+  font-size: clamp(1.12rem, 1.7vw, 1.42rem);
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -.025em;
+}
+.proof-board-title em { color: var(--v6-amber); font-style: italic; }
+.proof-board-list { display: grid; gap: .55rem; }
+.proof-lane {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr) 1rem;
+  align-items: center;
+  gap: .65rem;
+  padding: .72rem .78rem;
+  color: inherit;
+  text-decoration: none;
+  background: rgba(255,255,255,.018);
+  border: 1px solid var(--v6-stroke);
+  border-radius: 3px;
+  transition: background-color .18s ease, border-color .18s ease, transform .18s ease;
+}
+.proof-lane:hover,
+.proof-lane:focus-visible {
+  background: rgba(232,163,61,.055);
+  border-color: rgba(232,163,61,.48);
+}
+.proof-lane:hover { transform: translateY(-1px); }
+.proof-lane:focus-visible { outline: 2px solid var(--v6-amber); outline-offset: 2px; }
+.proof-lane-index {
+  align-self: start;
+  padding-top: .13rem;
+  color: var(--v6-amber);
+  font-family: var(--v6-font-mono);
+  font-size: .7rem;
+  letter-spacing: .04em;
+}
+.proof-lane-main { display: grid; gap: .16rem; min-width: 0; }
+.proof-lane-top {
+  color: var(--v6-text-dim);
+  font-family: var(--v6-font-mono);
+  font-size: .58rem;
+  letter-spacing: .1em;
+  line-height: 1.45;
+}
+.proof-lane-main strong { color: var(--v6-text-hi); font-size: .9rem; font-weight: 650; }
+.proof-lane-detail { color: var(--v6-text-mid); font-size: .77rem; line-height: 1.45; }
+.proof-lane-arrow { align-self: start; color: var(--v6-amber); font-size: .85rem; }
+.pl-readout.proof-board-note {
+  min-height: 0;
+  margin: 0;
+  padding: .7rem 0 0;
+  border-top: 1px dashed var(--v6-stroke);
+  color: var(--v6-text-dim);
+  font-family: var(--v6-font-mono);
+  font-size: .62rem;
+  line-height: 1.6;
+  letter-spacing: .025em;
+}
+html.light .proof-lane { background: rgba(255,255,255,.42); }
+html.light .proof-lane:hover,
+html.light .proof-lane:focus-visible { background: rgba(232,163,61,.1); }
+@media (max-width: 700px) {
+  .proof-board { gap: .68rem; }
+  .proof-lane { grid-template-columns: 1.65rem minmax(0, 1fr) .8rem; gap: .5rem; padding: .65rem .62rem; }
+  .proof-lane-top { font-size: .54rem; letter-spacing: .075em; }
+  .proof-lane-detail { font-size: .74rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .proof-lane { transition: none; }
+  .proof-lane:hover { transform: none; }
+}

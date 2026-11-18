@@ -510,11 +510,11 @@
         { n: 2, label: 'Midpoint (40%)', share: 0.40, dueOffset: 21 },
         { n: 3, label: 'Delivery (30%)', share: 0.30, dueOffset: 42 }
       ];
-    } else if (type === 'instalments') { // v18: 3 × 33%, no fees
+    } else if (type === 'instalments') { // v19: three equal no-fee payments; final payment absorbs rounding
       installments = [
-        { n: 1, label: 'Instalment 1 · kickoff (33%)', share: 0.3333, dueOffset: 0 },
-        { n: 2, label: 'Instalment 2 · mid-build (33%)', share: 0.3333, dueOffset: 14 },
-        { n: 3, label: 'Instalment 3 · delivery (34%)', share: 0.3334, dueOffset: 30 }
+        { n: 1, label: 'Instalment 1 · kickoff (⅓)', share: 1 / 3, dueOffset: 0 },
+        { n: 2, label: 'Instalment 2 · mid-build (⅓)', share: 1 / 3, dueOffset: 14 },
+        { n: 3, label: 'Instalment 3 · delivery (⅓)', share: 1 / 3, dueOffset: 30 }
       ];
     } else if (type === 'monthly') {
       installments = [
@@ -528,10 +528,16 @@
     }
     p.paymentPlanType = type;
     p.payments = installments.map(function (i) {
+      var usdAmount = Math.round(usd * i.share);
+      var kesAmount = Math.round(kes * i.share);
+      if (type === 'instalments' && i.n === 3) {
+        usdAmount = usd - Math.round(usd / 3) * 2;
+        kesAmount = kes - Math.round(kes / 3) * 2;
+      }
       return {
         n: i.n, label: i.label,
-        usd: Math.round(usd * i.share),
-        kes: Math.round(kes * i.share),
+        usd: usdAmount,
+        kes: kesAmount,
         dueDate: dayISO(i.dueOffset),
         status: 'due',        // due | sent | reported | submitted | verified | rejected | refunded
         events: [],           // immutable transition ledger (v21)

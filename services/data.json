@@ -1,10 +1,9 @@
 {
   "meta": {
-    "version": "1.5.0",
-    "lastUpdated": "2026-10-15",
+    "version": "1.7.0",
+    "lastUpdated": "2026-11-15",
     "currency": {
-      "usdToKes": 130,
-      "note": "KES prices use a local-market convention (~80/USD, discounted from the ~130 spot rate) for Kenyan clients"
+      "note": "USD and KES are independently published price schedules. KES amounts are not generated from a live exchange rate."
     }
   },
   "packages": [
@@ -381,18 +380,18 @@
       "id": "tapi-learn",
       "name": "Tapi Learn (ACLA)",
       "url": "https://acla.io/tapi-learn",
-      "tagline": "Climate leadership in your pocket — 11K+ learners, 38 countries",
+      "tagline": "Climate leadership in your pocket — client-reported platform reach: 11K+, 38 countries",
       "stats": [
         {
-          "label": "Active learners",
+          "label": "Platform learners (client-reported; not AI-attributed)",
           "value": "11K+"
         },
         {
-          "label": "Countries",
+          "label": "Countries (platform-wide; client-reported)",
           "value": "38"
         },
         {
-          "label": "Avg rating",
+          "label": "Platform rating (client-reported; not AI-attributed)",
           "value": "4.8★"
         },
         {
@@ -400,9 +399,9 @@
           "value": "EN · FR · SW"
         }
       ],
-      "description": "A free, Africa-built, multilingual mobile learning app for climate leadership. Features expert-led courses, verified certificates, an opportunities board, mentorship, and a 24/7 AI Career Coach.",
+      "description": "A free, Africa-built, multilingual mobile learning app for climate leadership. Features expert-led courses, verified certificates, an opportunities board, mentorship, and an AI Career Coach. ACLA's learner, country and rating figures are platform-wide, client-reported, and not attributed to AI features.",
       "whatIBuilt": [
-        "AI Career Coach — 24/7 interactive assistant for CV reviews, interview prep, career advice",
+        "On-demand AI Career Coach for CV reviews, interview prep, and career advice; service uptime/SLA not asserted",
         "Multilingual NLP pipeline (English · Français · Kiswahili)",
         "Personalized learning recommendations",
         "Opportunities matching engine (scholarships, jobs, fellowships)"
@@ -464,38 +463,39 @@
         "quote": "Victor built a 50-agent pipeline that processes what used to take our team 3 days in under 4 minutes. The real differentiator? Real math, not LLM wrappers.",
         "name": "Tech Lead",
         "role": "Data Intelligence Team",
-        "location": "Remote"
+        "location": "Remote",
+        "note": "Portfolio-presented testimonial; task definition, baseline, environment and measurement method are not published here, so the time comparison is not independently verified."
       }
     },
     {
       "id": "kilimopro",
       "name": "KilimoPRO",
       "url": "https://kilimo.pro",
-      "tagline": "Offline-first agricultural intelligence for smallholders across 8 IGAD countries",
+      "tagline": "Open-source agricultural AI prototype for low-connectivity workflows",
       "stats": [
         {
-          "label": "Data sources",
+          "label": "Data sources listed by project",
           "value": "22+"
         },
         {
-          "label": "Crop diseases",
-          "value": "30+"
+          "label": "Crop classes in project materials",
+          "value": "15"
         },
         {
           "label": "Languages",
           "value": "SW · EN"
         },
         {
-          "label": "Aligned",
-          "value": "NASIP 2026-30"
+          "label": "Policy reference",
+          "value": "NASIP; no endorsement"
         }
       ],
-      "description": "Offline-first mobile app for Kenyan smallholder farmers. On-device crop disease detection (TensorFlow Lite, MobileNetV3, PlantVillage), multi-LLM council for advisory, quant-based price forecasting (EWMA, GARCH, VaR).",
+      "description": "Open-source agricultural-AI prototype exploring on-device crop-disease detection and low-connectivity workflows. Country scope, crop classes and model performance describe project materials, not farmer reach or independently validated field results. Hosting, model calls and SMS may incur costs; no all-in $0/month operating cost is claimed.",
       "whatIBuilt": [
-        "On-device crop disease detection (TFLite, MobileNetV3, 91% accuracy, <4MB model)",
+        "On-device TensorFlow Lite crop-disease detection prototype; evaluation dataset and field performance are not reported here",
         "Multi-LLM Council (5 expert personas: agronomist, economist, climate scientist, extension officer, risk manager)",
         "Quant-based price forecasting (EWMA, GARCH(1,1), VaR, RSI)",
-        "22+ verified data sources (KilimoSTAT, FAOSTAT, KALRO, Google Earth Engine, CHIRPS, Sentinel-2)"
+        "22+ data sources listed in project materials; availability and verification are not independently assessed"
       ],
       "tech": [
         "Flutter",
@@ -509,7 +509,8 @@
         "quote": "I photographed my cassava leaves with my phone and got an instant diagnosis. No internet needed. This is what AI for farmers should look like.",
         "name": "John M.",
         "role": "Smallholder farmer",
-        "location": "Kakamega, Kenya"
+        "location": "Kakamega, Kenya",
+        "note": "Portfolio-attributed testimonial; participant identity and field-trial conditions are not independently verified or described. This is not presented as an independent field-validation study."
       }
     }
   ],
@@ -664,15 +665,15 @@
     },
     {
       "q": "Are your KES prices a currency conversion?",
-      "a": "No. KES prices use a local-market convention (~KES 80 per USD, below the ~130 spot rate) — a published local schedule for Kenyan clients, not an auto-conversion. The two currencies are priced as separate schedules, so USD and KES figures are not equivalent spot conversions."
+      "a": "No. USD and KES are separately published price schedules for different markets. KES amounts are not generated from a live exchange rate; the applicable currency and amount are confirmed in the written quote."
     },
     {
       "q": "Do you work with small businesses or only big companies?",
-      "a": "All sizes. The Starter Build ($12,000 / KES 960K, or 3 instalments of $4,200) is designed for SMBs, solo founders, and NGOs — one tool, shipped in weeks. Big Projects serve mid-market and enterprise teams commissioning multi-system programs. The Needs Assessment fits both."
+      "a": "All sizes. The Starter Build ($12,000 / KES 960K, or 3 instalments of $4,000 / KES 320K each, no fees) is designed for SMBs, solo founders, and NGOs — one tool, shipped in weeks. Big Projects serve mid-market and enterprise teams commissioning multi-system programs. The Needs Assessment fits both."
     },
     {
       "q": "Can you build AI that works in Swahili?",
-      "a": "Yes. Multilingual AI (English · Français · Kiswahili · Luganda · Amharic) is a core specialty. I built Tapi Learn (acla.io/tapi-learn) with full EN/FR/SW support and 11K+ learners across 38 countries."
+      "a": "Yes. Multilingual AI (English · Français · Kiswahili · Luganda · Amharic) is a core specialty. I built the EN/FR/SW AI layer for Tapi Learn (acla.io/tapi-learn). ACLA reports 11K+ learners across 38 countries platform-wide; those client-reported metrics are not attributed to AI features."
     },
     {
       "q": "What if I don't know what AI can do for my business?",

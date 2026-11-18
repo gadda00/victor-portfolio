@@ -219,28 +219,54 @@
     --accent-3: #059669 !important;
   }
   html, body { background: #fff !important; color: #0f172a !important; }
+  .reveal, .reveal.is-visible, .reveal-target, .reveal-target.revealed,
+  .v7-reveal, .v7-reveal.in-view {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .resume-hero *, .resume-body * {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
   .noise-overlay, nav#nav, footer, .resume-cta-row, .resume-print-btn,
   .nav-cta-download, .mobile-toggle, .theme-toggle, .skip-link { display: none !important; }
   .resume-hero {
-    padding: 0 0 1rem !important;
+    min-height: 0 !important;
+    height: auto !important;
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 0 0.5rem !important;
     background: none !important;
     border-bottom: 2px solid #0f172a !important;
     text-align: left !important;
   }
-  .resume-eyebrow { border: 1px solid #cbd5e1 !important; }
+  .resume-eyebrow { border: 0 !important; padding: 0 !important; letter-spacing: 0.04em !important; }
+  .resume-eyebrow .pulse-dot, .resume-section-icon { display: none !important; }
   .resume-title { font-size: 2rem !important; color: #0f172a !important; }
+  .resume-title, .resume-title .grad-text {
+    color: #0f172a !important;
+    -webkit-text-fill-color: #0f172a !important;
+    background: none !important;
+  }
+  .resume-hero::before, .resume-hero::after { display: none !important; }
   .resume-tagline, .resume-meta { color: #475569 !important; text-align: left !important; }
   .resume-meta .sep { display: inline-block; }
-  .resume-body { padding: 1rem 0 !important; max-width: 100% !important; }
+  .resume-body { padding: 0.5rem 0 !important; max-width: 100% !important; }
   .resume-card {
     background: #fff !important;
     border: 1px solid #cbd5e1 !important;
     box-shadow: none !important;
-    page-break-inside: avoid;
+    page-break-inside: auto;
+    break-inside: auto;
     padding: 0.75rem !important;
     margin-bottom: 0.5rem !important;
   }
-  .resume-section { margin-bottom: 1rem !important; page-break-inside: avoid; }
+  .resume-section { margin-bottom: 1rem !important; page-break-inside: auto; break-inside: auto; }
   .resume-section-title {
     border-bottom: 1px solid #0f172a !important;
     color: #0f172a !important;
@@ -248,10 +274,12 @@
     margin-bottom: 0.5rem !important;
   }
   .resume-section-title::after { display: none; }
-  .resume-bullets li { color: #0f172a !important; }
+  .resume-card p, .resume-bullets li, .resume-desc, .skill-val { font-size: 9pt !important; line-height: 1.28 !important; }
+  .resume-bullets li { color: #0f172a !important; padding-top: 2pt !important; padding-bottom: 2pt !important; }
   .resume-bullets li::before {
     background: #0891b2 !important;
   }
+  .resume-entry-head, .resume-role, .resume-section-title { break-after: avoid-page; page-break-after: avoid; }
   .resume-org { color: #7c3aed !important; }
   .skill-cat { color: #7c3aed !important; }
   .skill-val { color: #0f172a !important; }
@@ -260,17 +288,9 @@
     border: 1px solid #cbd5e1 !important;
     color: #475569 !important;
   }
-  .resume-references { border: 1px dashed #cbd5e1 !important; background: #fff !important; }
+  .resume-references { display: none !important; border: 1px dashed #cbd5e1 !important; background: #fff !important; }
   .lang-pill { background: #fff !important; border: 1px solid #cbd5e1 !important; }
   a { color: #0891b2 !important; text-decoration: none !important; }
-  a[href]:after {
-    content: " (" attr(href) ")";
-    font-size: 0.75rem;
-    color: #64748b;
-  }
-  /* Don't expand internal links */
-  a[href^="#"]:after, a[href^="/"]:after, a[href^="mailto:"]:after, a[href^="tel:"]:after {
-    content: "" !important;
-  }
+  a[href]:after { content: "" !important; }
   @page { margin: 14mm; }
 }
