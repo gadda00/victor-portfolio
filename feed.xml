@@ -7,7 +7,7 @@
     <atom:link href="https://victorndunda.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>AI Engineer building multi-agent intelligence systems and agricultural AI in Nairobi, Kenya.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 15 Nov 2026 05:21:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 18 Nov 2026 14:18:51 +0000</lastBuildDate>
     <managingEditor>mututandunda@gmail.com (Victor Ndunda)</managingEditor>
     <image>
       <url>https://victorndunda.com/og-image.png</url>
@@ -33,8 +33,8 @@
     <link>https://victorndunda.com/blog/articles/agents-in-production-2026.html</link>
     <guid isPermaLink="true">https://victorndunda.com/blog/articles/agents-in-production-2026.html</guid>
     <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-    <description>OSWorld says agents complete two-thirds of computer tasks now — and still fail one in three. What a year of shipping Keja AI, Tapi Learn and AgentReplay taught me about reliability, context and the economics of the agent era.</description>
-    <content:encoded><![CDATA[<p>OSWorld says agents complete two-thirds of computer tasks now — and still fail one in three. What a year of shipping Keja AI, Tapi Learn and AgentReplay taught me about reliability, context and the economics of the agent era.</p><p>Read time: 6 min · Word count: 1251</p><p><a href="https://victorndunda.com/blog/articles/agents-in-production-2026.html">Read full article →</a></p>]]></content:encoded>
+    <description>A practitioner’s essay on agent evaluation, context, reliability and cost, with project-reported examples from Keja AI, Tapi Learn and AgentReplay clearly scoped.</description>
+    <content:encoded><![CDATA[<p>A practitioner’s essay on agent evaluation, context, reliability and cost, with project-reported examples from Keja AI, Tapi Learn and AgentReplay clearly scoped.</p><p>Read time: 6 min · Word count: 1311</p><p><a href="https://victorndunda.com/blog/articles/agents-in-production-2026.html">Read full article →</a></p>]]></content:encoded>
     <author>mututandunda@gmail.com (Victor Ndunda)</author>      <category>AI agents</category>
       <category>production AI</category>
       <category>reliability</category>
@@ -47,8 +47,8 @@
     <link>https://victorndunda.com/blog/articles/africa-ai-view-from-nairobi.html</link>
     <guid isPermaLink="true">https://victorndunda.com/blog/articles/africa-ai-view-from-nairobi.html</guid>
     <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-    <description>Talent pipelines with 63,000+ applications, a national AI strategy with real dates, and products shipping in Swahili and French — the AI story the global discourse keeps missing, from where I sit.</description>
-    <content:encoded><![CDATA[<p>Talent pipelines with 63,000+ applications, a national AI strategy with real dates, and products shipping in Swahili and French — the AI story the global discourse keeps missing, from where I sit.</p><p>Read time: 6 min · Word count: 1268</p><p><a href="https://victorndunda.com/blog/articles/africa-ai-view-from-nairobi.html">Read full article →</a></p>]]></content:encoded>
+    <description>A Nairobi-based essay on Kenya’s AI strategy, African AI talent, language and infrastructure constraints, and local product-building. Product figures are platform- or client-reported and scoped.</description>
+    <content:encoded><![CDATA[<p>A Nairobi-based essay on Kenya’s AI strategy, African AI talent, language and infrastructure constraints, and local product-building. Product figures are platform- or client-reported and scoped.</p><p>Read time: 6 min · Word count: 1149</p><p><a href="https://victorndunda.com/blog/articles/africa-ai-view-from-nairobi.html">Read full article →</a></p>]]></content:encoded>
     <author>mututandunda@gmail.com (Victor Ndunda)</author>      <category>Kenya</category>
       <category>Africa</category>
       <category>AI talent</category>
@@ -57,12 +57,12 @@
       <category>Nairobi</category>
   </item>
     <item>
-    <title>AgentReplay: Deterministic Replay and Counterfactual Debugging for AI Agent Reliability</title>
+    <title>Engineering notes on a public MIT-licensed agent-replay project. The project reports byte-identical results on 12 synthetic tasks and 0.67% recording overhead; method details are not published here.</title>
     <link>https://victorndunda.com/blog/articles/agentreplay-deterministic-replay.html</link>
     <guid isPermaLink="true">https://victorndunda.com/blog/articles/agentreplay-deterministic-replay.html</guid>
     <pubDate>Sun, 12 Jul 2026 00:00:00 +0000</pubDate>
-    <description>A research-backed whitepaper on AgentReplay — an open-source deterministic replay and counterfactual debugging layer for AI agents. Bit-exact replay with zero model calls. 0.67% overhead, 100% reproduction fidelity.</description>
-    <content:encoded><![CDATA[<p>A research-backed whitepaper on AgentReplay — an open-source deterministic replay and counterfactual debugging layer for AI agents. Bit-exact replay with zero model calls. 0.67% overhead, 100% reproduction fidelity.</p><p>Read time: 18 min · Word count: 3459</p><p><a href="https://victorndunda.com/blog/articles/agentreplay-deterministic-replay.html">Read full article →</a></p>]]></content:encoded>
+    <description>Engineering notes on a public MIT-licensed agent-replay project. The project reports byte-identical results on 12 synthetic tasks and 0.67% recording overhead; method details are not published here.</description>
+    <content:encoded><![CDATA[<p>Engineering notes on a public MIT-licensed agent-replay project. The project reports byte-identical results on 12 synthetic tasks and 0.67% recording overhead; method details are not published here.</p><p>Read time: 11 min · Word count: 2211</p><p><a href="https://victorndunda.com/blog/articles/agentreplay-deterministic-replay.html">Read full article →</a></p>]]></content:encoded>
     <author>mututandunda@gmail.com (Victor Ndunda)</author>      <category>AgentReplay</category>
       <category>AI agents</category>
       <category>deterministic replay</category>
@@ -73,12 +73,12 @@
       <category>whitepaper</category>
   </item>
     <item>
-    <title>Building a 50-Agent Multi-Agent DAG Pipeline</title>
+    <title>Building a Six-Stage Multi-Agent DAG Pipeline</title>
     <link>https://victorndunda.com/blog/articles/building-50-agent-dag.html</link>
     <guid isPermaLink="true">https://victorndunda.com/blog/articles/building-50-agent-dag.html</guid>
     <pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
-    <description>How I designed and built Busara AI&#x27;s 6-stage parallel DAG pipeline with 50 specialized agents — from Kahn&#x27;s topological sort to circuit breakers and O(1) LRU caching.</description>
-    <content:encoded><![CDATA[<p>How I designed and built Busara AI's 6-stage parallel DAG pipeline with 50 specialized agents — from Kahn's topological sort to circuit breakers and O(1) LRU caching.</p><p>Read time: 5 min · Word count: 966</p><p><a href="https://victorndunda.com/blog/articles/building-50-agent-dag.html">Read full article →</a></p>]]></content:encoded>
+    <description>A technical walkthrough of Busara AI&#x27;s six-stage DAG design, topological sorting, circuit breakers and LRU caching. Architecture counts and internal timing examples are project-reported.</description>
+    <content:encoded><![CDATA[<p>A technical walkthrough of Busara AI's six-stage DAG design, topological sorting, circuit breakers and LRU caching. Architecture counts and internal timing examples are project-reported.</p><p>Read time: 5 min · Word count: 966</p><p><a href="https://victorndunda.com/blog/articles/building-50-agent-dag.html">Read full article →</a></p>]]></content:encoded>
     <author>mututandunda@gmail.com (Victor Ndunda)</author>      <category>multi-agent</category>
       <category>DAG</category>
       <category>TypeScript</category>
@@ -112,12 +112,12 @@
       <category>research</category>
   </item>
     <item>
-    <title>Real Math, Not Vibes: The Statistical Engines Behind Honest Forecasting</title>
+    <title>Statistical Methods in Busara AI: Forecasting, Regression &amp; Clustering</title>
     <link>https://victorndunda.com/blog/articles/real-math-not-vibes.html</link>
     <guid isPermaLink="true">https://victorndunda.com/blog/articles/real-math-not-vibes.html</guid>
     <pubDate>Sat, 20 Jun 2026 00:00:00 +0000</pubDate>
-    <description>Holt-Winters triple exponential smoothing, OLS regression via the normal equation, K-Means++ with silhouette scoring — the statistical engines behind Busara AI, and why real math matters when forecasts drive decisions.</description>
-    <content:encoded><![CDATA[<p>Holt-Winters triple exponential smoothing, OLS regression via the normal equation, K-Means++ with silhouette scoring — the statistical engines behind Busara AI, and why real math matters when forecasts drive decisions.</p><p>Read time: 3 min · Word count: 546</p><p><a href="https://victorndunda.com/blog/articles/real-math-not-vibes.html">Read full article →</a></p>]]></content:encoded>
+    <description>An overview of statistical methods discussed for Busara AI: Holt-Winters forecasting, OLS regression, K-Means, anomaly detection and a simplified Granger test. No benchmark results are presented.</description>
+    <content:encoded><![CDATA[<p>An overview of statistical methods discussed for Busara AI: Holt-Winters forecasting, OLS regression, K-Means, anomaly detection and a simplified Granger test. No benchmark results are presented.</p><p>Read time: 3 min · Word count: 499</p><p><a href="https://victorndunda.com/blog/articles/real-math-not-vibes.html">Read full article →</a></p>]]></content:encoded>
     <author>mututandunda@gmail.com (Victor Ndunda)</author>      <category>TypeScript</category>
       <category>statistics</category>
       <category>Holt-Winters</category>
